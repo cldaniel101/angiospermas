@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Angiospermas em Foco</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#b3ceb2",
+                        "surface-dim": "#dbdad6",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e4e2de",
+                        "on-background": "#1b1c1a",
+                        "outline": "#727973",
+                        "on-primary-fixed": "#012113",
+                        "tertiary": "#352f1e",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#bdb29c",
+                        "inverse-surface": "#30312e",
+                        "on-secondary-container": "#526a53",
+                        "on-secondary-fixed": "#0a200e",
+                        "primary-fixed-dim": "#accfb8",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#eae8e4",
+                        "surface-container-highest": "#e4e2de",
+                        "surface-container": "#efeeea",
+                        "on-tertiary-fixed": "#211b0c",
+                        "primary": "#163526",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#ceeacd",
+                        "surface-bright": "#fbf9f5",
+                        "tertiary-container": "#4c4533",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f5f3ef",
+                        "outline-variant": "#c2c8c1",
+                        "on-secondary-fixed-variant": "#354c37",
+                        "surface-tint": "#466553",
+                        "primary-container": "#2d4c3b",
+                        "surface": "#fbf9f5",
+                        "secondary-container": "#ceeacd",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#424843",
+                        "primary-fixed": "#c7ebd4",
+                        "tertiary-fixed-dim": "#d1c5ae",
+                        "on-primary-container": "#99bca6",
+                        "on-tertiary-fixed-variant": "#4d4634",
+                        "on-primary-fixed-variant": "#2e4d3c",
+                        "tertiary-fixed": "#ede1c9",
+                        "inverse-primary": "#accfb8",
+                        "background": "#fbf9f5",
+                        "secondary": "#4c644e",
+                        "on-surface": "#1b1c1a",
+                        "inverse-on-surface": "#f2f0ed"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "stack-md": "24px",
+                        "margin-desktop": "40px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "stack-lg": "48px",
+                        "stack-sm": "8px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "display": ["Libre Caslon Text"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Libre Caslon Text"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "caption": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg": ["36px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        .glass-card {
+            background: rgba(245, 243, 239, 0.7);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(45, 76, 59, 0.1);
+        }
+        .botanical-shadow {
+            box-shadow: 0 4px 20px -2px rgba(45, 76, 59, 0.05);
+        }
+        .botanical-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -4px rgba(45, 76, 59, 0.08);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: theme('colors.surface-container-low'); 
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: theme('colors.outline-variant'); 
+            border-radius: theme('borderRadius.full');
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased pt-24 custom-scrollbar">
+<header class="bg-surface dark:bg-surface-container-high fixed top-0 w-full border-b border-outline-variant/30 shadow-sm z-50">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-display text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight">
+                Angiospermas em Foco
+            </div>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary pb-1 text-label-md font-label-md uppercase scale-95 active:scale-90 transition-transform" href="#">Início</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors pb-1 text-label-md font-label-md uppercase scale-95 active:scale-90 transition-transform" href="#fabaceae">Fabaceae</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors pb-1 text-label-md font-label-md uppercase scale-95 active:scale-90 transition-transform" href="#poaceae">Poaceae</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors pb-1 text-label-md font-label-md uppercase scale-95 active:scale-90 transition-transform" href="#referencias">Referências</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors pb-1 text-label-md font-label-md uppercase scale-95 active:scale-90 transition-transform" href="#dados">Nossos dados</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col-reverse md:grid md:grid-cols-2 gap-gutter items-center min-h-[70vh]">
+<div class="flex flex-col gap-stack-md pr-0 md:pr-12">
+<div class="inline-flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full border border-primary/10 w-fit">
+<span class="material-symbols-outlined text-primary text-[18px]">local_florist</span>
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Guia de Campo Digital</span>
+</div>
+<h1 class="font-display text-headline-lg-mobile md:text-display text-on-background">Bem-vindo ao site de apresentação de algumas Angiospermas!</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    Explore o fascinante mundo botânico através das lentes de um herbário digital. Descubra a intrincada morfologia, características diagnósticas e curiosidades sobre as famílias botânicas que moldam nossos ecossistemas. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                </p>
+<div class="mt-4">
+<a class="inline-flex items-center justify-center bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded-lg shadow-sm hover:bg-primary-container transition-colors gap-2" href="#fabaceae">
+<span>Iniciar Exploração</span>
+<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+</div>
+</div>
+<div class="w-full rounded-2xl overflow-hidden botanical-shadow relative aspect-[4/3] md:aspect-auto md:h-full">
+<img alt="" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AP1WRLvjcmc0m_U0zWCHsD3Cbg31fsSiWmZgU0f8JR8wynZ4606tfKJcfDCf7nYZg98ZQXjjqXDGjtFgEMS6j1lkGgCE68OUuM_CY6ZlCyKkRWjNcSFo7jqeEZo_GMILwfPCPsFoyX2npc5NBLw_6ATUDRSMP0XKnPPcKqY5FDm62ZsE2d3UBtX-PzkvgfPE681VLUptWh07izsL4wknMLxvz_6DE_Nl2b1MEFdzLpWcezjIByw_U52rlfGZsw"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-surface-container-low/20 to-transparent mix-blend-overlay rounded-2xl pointer-events-none"></div>
+</div>
+</section>
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg" id="fabaceae">
+<div class="mb-stack-md flex flex-col items-center text-center max-w-2xl mx-auto">
+<h2 class="font-display text-headline-lg text-on-background mb-2">Sobre as Fabaceae</h2>
+<div class="font-display text-headline-md text-secondary italic mb-4">Leguminosae A. L. de Jussieu</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Família das leguminosas. Exemplo: feijão — subfamília Faboideae.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="A detailed, vintage-style botanical illustration of a legume plant, featuring delicate green leaves, small white and purple flowers, and a detailed cross-section of a seed pod. The illustration is set against a textured, light beige parchment paper background, evoking the feel of an antique naturalist's field journal. Soft, natural lighting highlights the organic shapes and earthy green and brown tones." src="https://lh3.googleusercontent.com/aida/AP1WRLvmZOIIj2tKF7VdlwWSUfGqw_sX-UczIjkDhTHl7eu1JwTzQa4CwIUE_f74R_UHoSC5xfhYxWlVOZCRRiGFOziFDqTWgwAOj-NHNuiF2xvXCF4T2lK0zxUCpp8zNHk2HMssOa63yVv1mvytRynrZcex14L_BKQlqpzZSKAKZrMvvBrLGSBynD50VJRV1t7wQkbi70OzWc2xmSCE_PLLiM9nl5JdKqRECIY0qcltPOnmv1xP1QIFbd_i9A"/>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">Informações gerais</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalA')">
+<span>Saiba</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
+<div class="h-48 overflow-hidden relative">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvqUljk6-SeQ9p6rb64_l_sf8AlP9LJhbkWW-3uv53mkI7yXB83E6n6_qOQFU9JYx8R9opLloUbxFMTy6uO1CO1ZrACadYNMZO5kdrkkI5dSPviCT22UB-Ntx_KiqwpdylNxB1NcWDjx7a74E8c5YerphfjrbvCWAXh5Bo569rdP7qY_P3kcnkvcA6CONnN9Y4JGWYlvgk5-g271NMwGbBtMgzjggx3tQGOtoXe_EurA3gDYgLPFd2U1w"/>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">Morfologia</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalB')">
+<span>Saiba</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="A close-up, macro-style illustration of a diverse collection of legume seeds and beans arranged artistically on a rustic wooden table. The composition includes vibrant red kidney beans, speckled pinto beans, and bright green peas, all illuminated by warm, diffused sunlight streaming through a nearby window. The scene captures a tactile, organic aesthetic typical of botanical studies." src="https://lh3.googleusercontent.com/aida/AP1WRLtGrx9jjHEWF6jEE1TVZcakVQXlBzmCJZUdqKTO0XQMxQeuT7m0q5mA-LSExkBfWvhBW0-83OLKaSm_NdAgZWxHwszxVmNvzXwGAf8C6KjCIwruNIVUB8-vHxy1rBSnK4x3mcjQaGU5V6Zsmm6uHa641A27bkmhdPtatat2ICWs0AZo4LMrzqHLC7AR077giAwK4lDsLeKktQsVfAabbJJHW6SMiKWfvzHr0G12-ZenArhdXjFsP0_uHg"/>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">Curiosidades</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalC')">
+<span>Saiba</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<div class="w-full flex justify-center py-8 opacity-50">
+<span class="material-symbols-outlined text-outline text-display" style="font-variation-settings: 'FILL' 0;">eco</span>
+</div>
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg" id="poaceae">
+<div class="mb-stack-md flex flex-col items-center text-center max-w-2xl mx-auto">
+<h2 class="font-display text-headline-lg text-on-background mb-2">Sobre as Poaceae</h2>
+<div class="font-display text-headline-md text-secondary italic mb-4">Gramineae A. L. de Jussieu</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Família das gramíneas. Exemplo: arroz — subfamília Ehrhartoideae.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
+<div class="h-48 overflow-hidden relative">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLv9AsJEIYJpTLDAeQy4s9hZusDhVBwDqMn4vy0Hin3C6T2rJGSEbAlV4mot82YJ3_XjNbQdW2_lJ-bt7ZkkXXNM23h5MFVO6v_gvBPoJu3Vn7--K5Zwlun_FISukd-vk5IUdLBh9yeWRqrrpkKLQGaQTpzN2TGoWSpqs_tpjWj661Wqguk0ZtKgADOr0v1_NcUKvXUkhU3ZPtaE8Y8xAVJiIlTf2VvvsufMYR7pWAisws2jf7eoiwQFulY"/>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">Informações gerais</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalA')">
+<span>Saiba</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="A meticulously detailed scientific diagram of a grass plant stem and root system, drawn in a classic botanical art style. The illustration highlights the intricate fibrous roots, the segmented culm, and a close-up of a ligule, rendered in soft sage greens and earthy browns on a slightly weathered, off-white paper canvas. The mood is academic and deeply grounded in natural history." src="https://lh3.googleusercontent.com/aida/AP1WRLuMNbDgygfWQNHh1qt-yqDsXP7V9-3B_WTUBfr9WydAbdW--tsQFDnqkIb0OSfdCfUlly6ACsNhdIKBVzO5JU_EfGcvG8WyppT6d8lu4wX4kIvpduAloYmtzNsnB3o4J0Igm3F_eI8eJZfqWi5cfSzlUahQSzo2T86asHHAXfBc6QxC7iiwJMADYQSydh8JCYg8h0yoOFnCXuyVlnFOPkn-S5NGtWDvDfzfA_77Q_CUS9XrsPSOJELIAE8"/>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">Morfologia</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalB')">
+<span>Saiba</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="An artistic, sweeping landscape illustration of a vast, golden wheat field blowing in the wind under a clear blue sky. The scene is rendered in a soft, impressionistic style with visible brushstrokes, emphasizing the movement and texture of the grasses. Warm, golden-hour lighting casts long shadows, creating a serene and expansive natural atmosphere." src="https://lh3.googleusercontent.com/aida/AP1WRLt6VfWDlovSZQbK-YCC8RsnOxhmVTHq1rifZftLu9D0O5ibq9-Mtk7JiMOw8z7SZZFbMgWJeXfdvrGnRx45JtSj8bjzFYYsRXDyMbC_2qOZgYC5NKZJ9I1fOdbuA5tv0Pkekqm55DqNz2qjcBkg4Qnu_otlhB19d3gF5G9aXEpTbY-9PqOmofO3x1xHsttnA2OokXWMD0BOz7Wlb43jWdG0OivUvAiPCMZvYjQzx0egLIH3I4gshoyziA"/>
+</div>
+<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">Curiosidades</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalC')">
+<span>Saiba</span>
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg border-t border-outline-variant/20 mt-stack-lg" id="referencias">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-display text-headline-lg text-on-background mb-4 text-center">Referências gerais</h2>
+<div class="bg-surface-container-low border-l-4 border-secondary p-6 rounded-r-lg mb-8 shadow-sm">
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+                        As referências listadas abaixo representam a bibliografia base do projeto. Para fontes específicas de cada tópico (morfologia, curiosidades, etc.), consulte o bloco 'Referências desta seção' disponível ao final de cada janela detalhada.
+                    </p>
+</div>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-1" style="font-variation-settings: 'FILL' 1;">park</span>
+<span class="font-body-md text-body-md text-on-background">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-1" style="font-variation-settings: 'FILL' 1;">park</span>
+<span class="font-body-md text-body-md text-on-background">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-1" style="font-variation-settings: 'FILL' 1;">park</span>
+<span class="font-body-md text-body-md text-on-background">Sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.</span>
+</li>
+</ul>
+</div>
+</section>
+</main>
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/20 py-stack-md mt-12 w-full" id="dados">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-stack-md max-w-container-max mx-auto gap-stack-md md:gap-0">
+<div class="flex flex-col gap-2 items-center md:items-start">
+<span class="font-display text-headline-md text-primary dark:text-primary-fixed-dim">Angiospermas em Foco</span>
+<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim opacity-80 hover:opacity-100 transition-opacity">© 2024 Angiospermas em Foco. Todos os direitos reservados.</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center md:text-left">
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-1">Integrantes</span>
+<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Lorem Ipsum</span>
+<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Dolor Sit Amet</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-1">Disciplina</span>
+<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Botânica Sistemática</span>
+<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">BIO-101</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-1">Instituição</span>
+<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Universidade Federal</span>
+<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Instituto de Biologia</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-1">Professor</span>
+<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Dr. Consectetur</span>
+</div>
+</div>
+</div>
+</footer>
+<div class="fixed inset-0 bg-on-background/40 backdrop-blur-sm z-[100] hidden flex items-center justify-center p-4 md:p-8 opacity-0 transition-opacity duration-300" id="modalOverlay">
+<div class="bg-surface-container-lowest w-full max-w-4xl max-h-[90vh] rounded-2xl shadow-2xl flex flex-col hidden transform scale-95 transition-transform duration-300 relative overflow-hidden" id="modalA">
+<div class="flex justify-between items-center p-6 border-b border-outline-variant/20 bg-surface">
+<h3 class="font-display text-headline-md text-primary">Informações Gerais</h3>
+<button class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow flex flex-col gap-stack-md bg-background">
+<div class="flex flex-col md:flex-row gap-gutter">
+<div class="flex-1 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+<h4 class="font-headline-md text-headline-md text-on-background mb-3">Texto I</h4>
+<p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+</div>
+<div class="flex-1 rounded-xl overflow-hidden botanical-shadow h-64 md:h-auto border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A vintage, sepia-toned botanical sketch of a generic dicotyledon plant showcasing detailed root structure, stem nodes, and broad leaves. The illustration is placed on aged, highly textured parchment paper with subtle, faded handwritten field notes visible in the margins, creating a highly authentic, scholarly, and antique herbarium aesthetic." src="https://lh3.googleusercontent.com/aida/AP1WRLsHLSaAvkBsH2B95LEDRCe4m-HTqs_6_OF-DbLueD6d7_1JIkw5Kn4otL9ZP_Ew6I42ywG39pFnYW7q9sgMDwomeCIpGxqBbAULzGJq3mpUbGyXaX9wD4eTaSpABinEzvUo6d4SM_SMJQNf9SoiwMr25IksNH8wAJMdNQEjGxSxSOMw3HGC8C_DxChXtO7yN5gACo5tyHKHifIbDyPKtoRMLL2EZd9Tj2SSdAYnu4pm6EvBZLMyWHyrlwE"/>
+</div>
+</div>
+<div class="mt-4">
+<h4 class="font-label-md text-label-md text-secondary uppercase tracking-wider mb-3">Tabela com caracteres diagnósticos</h4>
+<div class="overflow-x-auto rounded-lg border border-outline-variant/30">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant/30">
+<th class="p-4 font-label-md text-label-md text-on-surface">Characteristic</th>
+<th class="p-4 font-label-md text-label-md text-on-surface">Description</th>
+<th class="p-4 font-label-md text-label-md text-on-surface">Importance</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface-variant">
+<tr class="border-b border-outline-variant/20 bg-surface-container-lowest">
+<td class="p-4 font-medium text-on-background">Lorem</td>
+<td class="p-4">Ipsum dolor sit amet consectetur.</td>
+<td class="p-4">High taxonomic value</td>
+</tr>
+<tr class="border-b border-outline-variant/20 bg-surface-container-low/50">
+<td class="p-4 font-medium text-on-background">Adipiscing</td>
+<td class="p-4">Elit sed do eiusmod tempor.</td>
+<td class="p-4">Diagnostic at family level</td>
+</tr>
+<tr class="bg-surface-container-lowest">
+<td class="p-4 font-medium text-on-background">Incididunt</td>
+<td class="p-4">Ut labore et dolore magna aliqua.</td>
+<td class="p-4">Secondary characteristic</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="flex justify-center mt-4">
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-6 py-3 rounded-lg shadow-sm hover:bg-on-secondary-container transition-colors border border-outline/10 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">account_tree</span>
+<span>Chave para principais famílias da ordem</span>
+</button>
+</div>
+<div class="mt-8 bg-surface-container-low p-6 rounded-xl border-l-4 border-outline-variant">
+<h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-2">Referências desta seção</h4>
+<ul class="list-disc list-inside font-caption text-caption text-outline space-y-1">
+<li>Autor A. et al., 2020. Título do artigo lorem ipsum. Journal of Botany, 45(2), 112-130.</li>
+<li>Autor B., 2018. Livro sobre sistemática vegetal dolor sit amet. Editora Universitária.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest w-full max-w-4xl max-h-[90vh] rounded-2xl shadow-2xl flex flex-col hidden transform scale-95 transition-transform duration-300 relative overflow-hidden" id="modalB">
+<div class="flex justify-between items-center p-6 border-b border-outline-variant/20 bg-surface">
+<h3 class="font-display text-headline-md text-primary">Morfologia</h3>
+<button class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow flex flex-col gap-stack-md bg-background">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-4">
+<div class="rounded-xl overflow-hidden botanical-shadow aspect-square border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A close-up, highly detailed macro photograph of a botanical specimen showing complex floral structures. The focus is incredibly sharp on the stamen and pistil, set against a softly blurred, creamy beige background that emphasizes the organic, delicate textures and subtle green and yellow hues of the plant tissue." src="https://lh3.googleusercontent.com/aida/AP1WRLsu3LLkm9BWV0snrlbceMnbK2AHjY1lG49baCybetUv1PJ482g9jZbNPloXL3vWpW-u69IzEXeUPH2HAHbAPgUUMSzeMd3PuqJH_l7Orwjs32UtnBt0mv7OTsnNQSXdKhgW_UmbzdMWIdyOaJMNb-_kzXyi4F4neFPqMGgT16Fs1vO4fEK6JseLX9EjJFvuiAy0MJ1c9O2r5UsiJtPuazjBkI_zOUFtAiHM64a6WHeKbtXFOjadDkpIHg4"/>
+</div>
+<div class="rounded-xl overflow-hidden botanical-shadow aspect-square border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A beautifully composed flat lay image of various leaves and small stems arranged symmetrically on a clean, light ivory paper surface. The leaves exhibit varying shades of sage, deep forest green, and hints of yellow, casting soft, natural shadows that create a calm, organized, and scientifically observant aesthetic." src="https://lh3.googleusercontent.com/aida/AP1WRLvlol9v09xpDP2dgTfVBU-9l_q2_4VxS_sEEyOdxjz2s5oF5KyA3tmCfGAQAOe0OsBGhWAi41cFOT7Dg4WfPhBwsY-EtT0v1oVroc45o-7jHGDaLsvjF64pX5nH9Hs90EU2z5UBmLU5QYxfKa-_IQrBK92biqx7kVNbXMNcL9su24D5EpdAIf0Yu92hqpwl8ZqRXv8WofBBrz9xKDyiijVmwrAhp3de-aFU6a6PHQ0lcbxjI1XyLMFSAD0"/>
+</div>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+<h4 class="font-headline-md text-headline-md text-on-background mb-3">Texto II</h4>
+<p class="mb-4">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p>
+<p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?</p>
+</div>
+<div class="mt-8 bg-surface-container-low p-6 rounded-xl border-l-4 border-outline-variant">
+<h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-2">Referências desta seção</h4>
+<ul class="list-disc list-inside font-caption text-caption text-outline space-y-1">
+<li>Autor C. et al., 2021. Estudo morfológico detalhado lorem ipsum. Plant Morphology, 12(4), 50-65.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest w-full max-w-5xl max-h-[90vh] rounded-2xl shadow-2xl flex flex-col hidden transform scale-95 transition-transform duration-300 relative overflow-hidden" id="modalC">
+<div class="flex justify-between items-center p-6 border-b border-outline-variant/20 bg-surface">
+<h3 class="font-display text-headline-md text-primary">Curiosidades</h3>
+<button class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-0 overflow-y-auto custom-scrollbar flex-grow bg-background flex flex-col md:flex-row">
+<div class="w-full md:w-2/5 h-64 md:h-auto relative border-r border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A striking, atmospheric photograph of a historic, wood-paneled herbarium library room. The scene features tall wooden shelves filled with large, leather-bound botanical folios and glass jars containing preserved plant specimens. The room is softly lit by a single large window, casting long, dramatic shadows and creating a mood of quiet, academic discovery and timeless natural science." src="https://lh3.googleusercontent.com/aida/AP1WRLu3A-99nllyYM2WgzvdxsyuViSIdqyBKoFlgONO72_5Qf4YA0_sgZ3PT34YpB9xqQ9KST0crodmGNArVX5b2nk91yS4fUmkj1GwfamkxE7P7Dzi7oYqJiaU4oJWbFWiz_-Vs8_K2OaKYDhq2y87wXEL6E71bdOekv_JMHPu_avYNCR5yYP7e8rzMxalXAA0hPc2Sllki-ZhsJ6U3qugKbuel6gvOtbwUczDVEOIVRPEXLyJr2IHpjozPWs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-6 md:hidden">
+<span class="text-white font-label-md text-label-md uppercase tracking-wide">Fatos Fascinantes</span>
+</div>
+</div>
+<div class="w-full md:w-3/5 p-6 md:p-10 flex flex-col justify-between">
+<div>
+<div class="inline-flex items-center gap-2 text-tertiary-container mb-4 bg-tertiary-fixed px-3 py-1 rounded-full text-caption font-bold uppercase tracking-widest hidden md:inline-flex">
+<span class="material-symbols-outlined text-[16px]">lightbulb</span> Fatos Fascinantes
+                        </div>
+<h4 class="font-headline-lg text-headline-lg text-on-background mb-6 leading-tight">Texto III</h4>
+<div class="font-body-md text-body-md text-on-surface-variant leading-relaxed space-y-4">
+<p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga.</p>
+<p>Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus.</p>
+</div>
+</div>
+<div class="mt-8 bg-surface-container p-5 rounded-lg border border-outline-variant/20">
+<h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">book</span> Referências desta seção
+                        </h4>
+<ul class="list-disc list-inside font-caption text-caption text-outline space-y-1">
+<li>Autor D., 2019. Curiosidades botânicas sit amet. Nature History Magazine.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+        const overlay = document.getElementById('modalOverlay');
+        let currentOpenModal = null;
+
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            
+            overlay.classList.remove('hidden');
+            // Small delay to allow display:block to apply before animating opacity/transform
+            setTimeout(() => {
+                overlay.classList.remove('opacity-0');
+                modal.classList.remove('hidden');
+                setTimeout(() => {
+                    modal.classList.remove('scale-95', 'opacity-0');
+                    modal.classList.add('scale-100', 'opacity-100');
+                }, 10);
+            }, 10);
+            
+            currentOpenModal = modal;
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling
+        }
+
+        function closeModal() {
+            if (!currentOpenModal) return;
+            
+            currentOpenModal.classList.remove('scale-100', 'opacity-100');
+            currentOpenModal.classList.add('scale-95', 'opacity-0');
+            overlay.classList.add('opacity-0');
+            
+            setTimeout(() => {
+                currentOpenModal.classList.add('hidden');
+                overlay.classList.add('hidden');
+                currentOpenModal = null;
+                document.body.style.overflow = '';
+            }, 300); // Match transition duration
+        }
+
+        // Close on overlay click
+        overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) {
+                closeModal();
+            }
+        });
+
+        // Close on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && currentOpenModal) {
+                closeModal();
+            }
+        });
+    </script>
+</body></html>
