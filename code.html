@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-
-<html class="light" lang="pt-BR"><head>
+<html class="light" lang="pt-BR">
+<head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Angiospermas em Foco</title>
@@ -9,499 +9,851 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "secondary-fixed-dim": "#b3ceb2",
-                        "surface-dim": "#dbdad6",
-                        "error-container": "#ffdad6",
-                        "surface-variant": "#e4e2de",
-                        "on-background": "#1b1c1a",
-                        "outline": "#727973",
-                        "on-primary-fixed": "#012113",
-                        "tertiary": "#352f1e",
-                        "surface-container-lowest": "#ffffff",
-                        "on-secondary": "#ffffff",
-                        "on-tertiary-container": "#bdb29c",
-                        "inverse-surface": "#30312e",
-                        "on-secondary-container": "#526a53",
-                        "on-secondary-fixed": "#0a200e",
-                        "primary-fixed-dim": "#accfb8",
-                        "on-tertiary": "#ffffff",
-                        "surface-container-high": "#eae8e4",
-                        "surface-container-highest": "#e4e2de",
-                        "surface-container": "#efeeea",
-                        "on-tertiary-fixed": "#211b0c",
-                        "primary": "#163526",
-                        "on-primary": "#ffffff",
-                        "secondary-fixed": "#ceeacd",
-                        "surface-bright": "#fbf9f5",
-                        "tertiary-container": "#4c4533",
-                        "error": "#ba1a1a",
-                        "surface-container-low": "#f5f3ef",
-                        "outline-variant": "#c2c8c1",
-                        "on-secondary-fixed-variant": "#354c37",
-                        "surface-tint": "#466553",
-                        "primary-container": "#2d4c3b",
-                        "surface": "#fbf9f5",
-                        "secondary-container": "#ceeacd",
-                        "on-error-container": "#93000a",
-                        "on-error": "#ffffff",
-                        "on-surface-variant": "#424843",
-                        "primary-fixed": "#c7ebd4",
-                        "tertiary-fixed-dim": "#d1c5ae",
-                        "on-primary-container": "#99bca6",
-                        "on-tertiary-fixed-variant": "#4d4634",
-                        "on-primary-fixed-variant": "#2e4d3c",
-                        "tertiary-fixed": "#ede1c9",
-                        "inverse-primary": "#accfb8",
-                        "background": "#fbf9f5",
-                        "secondary": "#4c644e",
-                        "on-surface": "#1b1c1a",
-                        "inverse-on-surface": "#f2f0ed"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                    "spacing": {
-                        "margin-mobile": "16px",
-                        "stack-md": "24px",
-                        "margin-desktop": "40px",
-                        "container-max": "1280px",
-                        "gutter": "24px",
-                        "stack-lg": "48px",
-                        "stack-sm": "8px",
-                        "unit": "8px"
-                    },
-                    "fontFamily": {
-                        "display": ["Libre Caslon Text"],
-                        "body-md": ["Plus Jakarta Sans"],
-                        "headline-md": ["Libre Caslon Text"],
-                        "headline-lg": ["Libre Caslon Text"],
-                        "body-lg": ["Plus Jakarta Sans"],
-                        "headline-lg-mobile": ["Libre Caslon Text"],
-                        "label-md": ["Plus Jakarta Sans"],
-                        "caption": ["Plus Jakarta Sans"]
-                    },
-                    "fontSize": {
-                        "display": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
-                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
-                        "headline-lg": ["36px", { "lineHeight": "1.2", "fontWeight": "600" }],
-                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "fontWeight": "600" }],
-                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
-                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "500" }]
-                    }
-                }
+tailwind.config = {
+    darkMode: "class",
+    theme: {
+        extend: {
+            colors: {
+                "secondary-fixed-dim": "#b3ceb2",
+                "surface-dim": "#dbdad6",
+                "error-container": "#ffdad6",
+                "surface-variant": "#e4e2de",
+                "on-background": "#1b1c1a",
+                "outline": "#727973",
+                "on-primary-fixed": "#012113",
+                "tertiary": "#352f1e",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary": "#ffffff",
+                "on-tertiary-container": "#bdb29c",
+                "inverse-surface": "#30312e",
+                "on-secondary-container": "#526a53",
+                "on-secondary-fixed": "#0a200e",
+                "primary-fixed-dim": "#accfb8",
+                "on-tertiary": "#ffffff",
+                "surface-container-high": "#eae8e4",
+                "surface-container-highest": "#e4e2de",
+                "surface-container": "#efeeea",
+                "on-tertiary-fixed": "#211b0c",
+                "primary": "#163526",
+                "on-primary": "#ffffff",
+                "secondary-fixed": "#ceeacd",
+                "surface-bright": "#fbf9f5",
+                "tertiary-container": "#4c4533",
+                "error": "#ba1a1a",
+                "surface-container-low": "#f5f3ef",
+                "outline-variant": "#c2c8c1",
+                "on-secondary-fixed-variant": "#354c37",
+                "surface-tint": "#466553",
+                "primary-container": "#2d4c3b",
+                "surface": "#fbf9f5",
+                "secondary-container": "#ceeacd",
+                "on-error-container": "#93000a",
+                "on-error": "#ffffff",
+                "on-surface-variant": "#424843",
+                "primary-fixed": "#c7ebd4",
+                "tertiary-fixed-dim": "#d1c5ae",
+                "on-primary-container": "#99bca6",
+                "on-tertiary-fixed-variant": "#4d4634",
+                "on-primary-fixed-variant": "#2e4d3c",
+                "tertiary-fixed": "#ede1c9",
+                "inverse-primary": "#accfb8",
+                "background": "#fbf9f5",
+                "secondary": "#4c644e",
+                "on-surface": "#1b1c1a",
+                "inverse-on-surface": "#f2f0ed"
+            },
+            borderRadius: {
+                DEFAULT: "0.25rem",
+                lg: "0.5rem",
+                xl: "0.75rem",
+                full: "9999px"
+            },
+            spacing: {
+                "margin-mobile": "16px",
+                "stack-md": "24px",
+                "margin-desktop": "40px",
+                "container-max": "1280px",
+                "gutter": "24px",
+                "stack-lg": "48px",
+                "stack-sm": "8px",
+                "unit": "8px"
+            },
+            fontFamily: {
+                display: ["Libre Caslon Text", "serif"],
+                "body-md": ["Plus Jakarta Sans", "sans-serif"],
+                "headline-md": ["Libre Caslon Text", "serif"],
+                "headline-lg": ["Libre Caslon Text", "serif"],
+                "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+                "headline-lg-mobile": ["Libre Caslon Text", "serif"],
+                "label-md": ["Plus Jakarta Sans", "sans-serif"],
+                caption: ["Plus Jakarta Sans", "sans-serif"]
+            },
+            fontSize: {
+                display: ["48px", { lineHeight: "1.1", letterSpacing: "0", fontWeight: "700" }],
+                "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+                "headline-md": ["24px", { lineHeight: "1.3", fontWeight: "600" }],
+                "headline-lg": ["36px", { lineHeight: "1.2", fontWeight: "600" }],
+                "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                "headline-lg-mobile": ["28px", { lineHeight: "1.2", fontWeight: "600" }],
+                "label-md": ["14px", { lineHeight: "1.2", letterSpacing: "0", fontWeight: "600" }],
+                caption: ["12px", { lineHeight: "1.4", fontWeight: "500" }]
             }
         }
-    </script>
+    }
+}
+</script>
 <style>
-        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
-        .glass-card {
-            background: rgba(245, 243, 239, 0.7);
-            backdrop-filter: blur(8px);
-            border: 1px solid rgba(45, 76, 59, 0.1);
-        }
-        .botanical-shadow {
-            box-shadow: 0 4px 20px -2px rgba(45, 76, 59, 0.05);
-        }
-        .botanical-hover:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 24px -4px rgba(45, 76, 59, 0.08);
-        }
-        .custom-scrollbar::-webkit-scrollbar {
-            width: 8px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-track {
-            background: theme('colors.surface-container-low'); 
-        }
-        .custom-scrollbar::-webkit-scrollbar-thumb {
-            background: theme('colors.outline-variant'); 
-            border-radius: theme('borderRadius.full');
-        }
-    </style>
+    :root {
+        color-scheme: light;
+        --background: #fbf9f5;
+        --surface: #fbf9f5;
+        --surface-low: #f5f3ef;
+        --surface-mid: #efeeea;
+        --surface-high: #e4e2de;
+        --primary: #163526;
+        --primary-soft: #2d4c3b;
+        --secondary: #4c644e;
+        --text: #1b1c1a;
+        --muted: #424843;
+        --outline: #c2c8c1;
+        --accent: #7a5a28;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+        background: var(--background);
+        color: var(--text);
+    }
+
+    .botanical-shadow {
+        box-shadow: 0 8px 24px -10px rgba(45, 76, 59, 0.28);
+    }
+
+    .botanical-hover:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 18px 34px -18px rgba(45, 76, 59, 0.34);
+    }
+
+    .custom-scrollbar::-webkit-scrollbar { width: 8px; height: 8px; }
+    .custom-scrollbar::-webkit-scrollbar-track { background: var(--surface-low); }
+    .custom-scrollbar::-webkit-scrollbar-thumb { background: var(--outline); border-radius: 9999px; }
+
+    .modal-copy p + p { margin-top: 1rem; }
+    .modal-copy h4 + p,
+    .modal-copy h5 + p { margin-top: 0.5rem; }
+
+    .leaf-list li {
+        position: relative;
+        padding-left: 1.25rem;
+    }
+
+    .leaf-list li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.72em;
+        width: 0.45rem;
+        height: 0.45rem;
+        border-radius: 9999px;
+        background: var(--secondary);
+    }
+</style>
 </head>
-<body class="font-body-md text-body-md antialiased pt-24 custom-scrollbar">
-<header class="bg-surface dark:bg-surface-container-high fixed top-0 w-full border-b border-outline-variant/30 shadow-sm z-50">
-<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
-<div class="font-display text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight">
-                Angiospermas em Foco
-            </div>
-<nav class="hidden md:flex items-center gap-gutter">
-<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary pb-1 text-label-md font-label-md uppercase scale-95 active:scale-90 transition-transform" href="#">Início</a>
-<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors pb-1 text-label-md font-label-md uppercase scale-95 active:scale-90 transition-transform" href="#fabaceae">Fabaceae</a>
-<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors pb-1 text-label-md font-label-md uppercase scale-95 active:scale-90 transition-transform" href="#poaceae">Poaceae</a>
-<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors pb-1 text-label-md font-label-md uppercase scale-95 active:scale-90 transition-transform" href="#referencias">Referências</a>
-<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors pb-1 text-label-md font-label-md uppercase scale-95 active:scale-90 transition-transform" href="#dados">Nossos dados</a>
-</nav>
-</div>
+<body class="font-body-md text-body-md antialiased pt-20 custom-scrollbar">
+<header class="bg-surface/95 fixed top-0 w-full border-b border-outline-variant/40 shadow-sm z-50 backdrop-blur">
+    <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto gap-4">
+        <a class="font-display text-headline-md text-primary" href="#inicio">Angiospermas em Foco</a>
+        <nav class="hidden md:flex items-center gap-gutter">
+            <a class="text-primary font-bold border-b-2 border-primary pb-1 text-label-md font-label-md uppercase" href="#inicio">Início</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors pb-1 text-label-md font-label-md uppercase" href="#fabaceae">Fabaceae</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors pb-1 text-label-md font-label-md uppercase" href="#poaceae">Poaceae</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors pb-1 text-label-md font-label-md uppercase" href="#referencias">Referências</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors pb-1 text-label-md font-label-md uppercase" href="#dados">Dados</a>
+        </nav>
+    </div>
 </header>
-<main>
-<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col-reverse md:grid md:grid-cols-2 gap-gutter items-center min-h-[70vh]">
-<div class="flex flex-col gap-stack-md pr-0 md:pr-12">
-<div class="inline-flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full border border-primary/10 w-fit">
-<span class="material-symbols-outlined text-primary text-[18px]">local_florist</span>
-<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Guia de Campo Digital</span>
-</div>
-<h1 class="font-display text-headline-lg-mobile md:text-display text-on-background">Bem-vindo ao site de apresentação de algumas Angiospermas!</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-                    Explore o fascinante mundo botânico através das lentes de um herbário digital. Descubra a intrincada morfologia, características diagnósticas e curiosidades sobre as famílias botânicas que moldam nossos ecossistemas. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+<main class="scroll-mt-24" id="inicio">
+    <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg grid grid-cols-1 lg:grid-cols-[1fr_0.8fr] gap-gutter items-center">
+        <div class="flex flex-col gap-stack-md">
+            <div class="inline-flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full border border-primary/10 w-fit">
+                <span class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">local_florist</span>
+                <span class="font-label-md text-label-md text-primary uppercase">Guia de campo digital</span>
+            </div>
+            <h1 class="font-display text-headline-lg-mobile md:text-display text-on-background">Fabaceae e Poaceae no estudo das angiospermas</h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed max-w-3xl">
+                Material didático sobre sistemática, morfologia, identificação e importância econômica de duas famílias fundamentais: Leguminosae/Fabaceae, família do feijão, e Poaceae/Gramineae, família do arroz.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl">
+                <div class="bg-surface-container-low border border-outline-variant/40 rounded-lg p-4">
+                    <span class="font-label-md text-label-md uppercase text-secondary">Fabales</span>
+                    <p class="font-body-md text-body-md text-on-background mt-1">Leguminosas, legumes e fixação de nitrogênio.</p>
+                </div>
+                <div class="bg-surface-container-low border border-outline-variant/40 rounded-lg p-4">
+                    <span class="font-label-md text-label-md uppercase text-secondary">Poales</span>
+                    <p class="font-body-md text-body-md text-on-background mt-1">Gramíneas, cariopse e cereais.</p>
+                </div>
+                <div class="bg-surface-container-low border border-outline-variant/40 rounded-lg p-4">
+                    <span class="font-label-md text-label-md uppercase text-secondary">UEFS 2026</span>
+                    <p class="font-body-md text-body-md text-on-background mt-1">Sistemática Vegetal - Embriófitas.</p>
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-3">
+                <a class="inline-flex items-center justify-center bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-lg shadow-sm hover:bg-primary-container transition-colors gap-2" href="#fabaceae">
+                    <span>Explorar famílias</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+                </a>
+                <a class="inline-flex items-center justify-center bg-surface-container text-primary font-label-md text-label-md px-6 py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors gap-2" href="#referencias">
+                    <span>Ver bibliografia</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu_book</span>
+                </a>
+            </div>
+        </div>
+        <figure class="w-full overflow-hidden rounded-lg botanical-shadow border border-outline-variant/30 bg-surface-container-low">
+            <img alt="Composição botânica representando angiospermas em um guia de campo" class="w-full h-[340px] md:h-[460px] object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvjcmc0m_U0zWCHsD3Cbg31fsSiWmZgU0f8JR8wynZ4606tfKJcfDCf7nYZg98ZQXjjqXDGjtFgEMS6j1lkGgCE68OUuM_CY6ZlCyKkRWjNcSFo7jqeEZo_GMILwfPCPsFoyX2npc5NBLw_6ATUDRSMP0XKnPPcKqY5FDm62ZsE2d3UBtX-PzkvgfPE681VLUptWh07izsL4wknMLxvz_6DE_Nl2b1MEFdzLpWcezjIByw_U52rlfGZsw"/>
+            <figcaption class="px-5 py-4 font-caption text-caption text-on-surface-variant">
+                Famílias estudadas: Fabaceae, das leguminosas, e Poaceae, das gramíneas.
+            </figcaption>
+        </figure>
+    </section>
+
+    <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg scroll-mt-24" id="fabaceae">
+        <div class="mb-stack-md flex flex-col items-center text-center max-w-3xl mx-auto">
+            <span class="font-label-md text-label-md text-secondary uppercase">Ordem Fabales</span>
+            <h2 class="font-display text-headline-lg text-on-background mt-2 mb-2">Sobre as Fabaceae</h2>
+            <div class="font-display text-headline-md text-secondary italic mb-4">Leguminosae A. L. de Jussieu</div>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+                Família das leguminosas, com representantes como feijão, soja, ervilha, amendoim, jurema, angico, pau-brasil, flamboyant e pata-de-vaca.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300 border border-outline-variant/30">
+                <div class="h-48 overflow-hidden">
+                    <img alt="Ilustração botânica de uma leguminosa com folhas e frutos" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvmZOIIj2tKF7VdlwWSUfGqw_sX-UczIjkDhTHl7eu1JwTzQa4CwIUE_f74R_UHoSC5xfhYxWlVOZCRRiGFOziFDqTWgwAOj-NHNuiF2xvXCF4T2lK0zxUCpp8zNHk2HMssOa63yVv1mvytRynrZcex14L_BKQlqpzZSKAKZrMvvBrLGSBynD50VJRV1t7wQkbi70OzWc2xmSCE_PLLiM9nl5JdKqRECIY0qcltPOnmv1xP1QIFbd_i9A"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-headline-md text-headline-md text-on-background mb-3">Informações gerais</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Visão geral da família, nomenclatura Leguminosae/Fabaceae e classificação moderna em seis subfamílias.</p>
+                    <button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalFabaceaeInfo')">
+                        <span>Abrir ficha</span>
+                        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                    </button>
+                </div>
+            </article>
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300 border border-outline-variant/30">
+                <div class="h-48 overflow-hidden">
+                    <img alt="Flor de leguminosa em detalhe, destacando estruturas florais" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvqUljk6-SeQ9p6rb64_l_sf8AlP9LJhbkWW-3uv53mkI7yXB83E6n6_qOQFU9JYx8R9opLloUbxFMTy6uO1CO1ZrACadYNMZO5kdrkkI5dSPviCT22UB-Ntx_KiqwpdylNxB1NcWDjx7a74E8c5YerphfjrbvCWAXh5Bo569rdP7qY_P3kcnkvcA6CONnN9Y4JGWYlvgk5-g271NMwGbBtMgzjggx3tQGOtoXe_EurA3gDYgLPFd2U1w"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-headline-md text-headline-md text-on-background mb-3">Morfologia</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Hábito, folhas, flores, fruto legume e diferenças entre Faboideae, Mimosoideae e Caesalpinioideae.</p>
+                    <button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalFabaceaeMorfologia')">
+                        <span>Abrir ficha</span>
+                        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                    </button>
+                </div>
+            </article>
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300 border border-outline-variant/30">
+                <div class="h-48 overflow-hidden">
+                    <img alt="Grãos e sementes de leguminosas usados na alimentação humana" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLtGrx9jjHEWF6jEE1TVZcakVQXlBzmCJZUdqKTO0XQMxQeuT7m0q5mA-LSExkBfWvhBW0-83OLKaSm_NdAgZWxHwszxVmNvzXwGAf8C6KjCIwruNIVUB8-vHxy1rBSnK4x3mcjQaGU5V6Zsmm6uHa641A27bkmhdPtatat2ICWs0AZo4LMrzqHLC7AR077giAwK4lDsLeKktQsVfAabbJJHW6SMiKWfvzHr0G12-ZenArhdXjFsP0_uHg"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-headline-md text-headline-md text-on-background mb-3">Identificação e importância</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Chave dicotômica, glossário, usos alimentares, agrícolas, ecológicos, ornamentais e madeireiros.</p>
+                    <button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalFabaceaeIdentificacao')">
+                        <span>Abrir ficha</span>
+                        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                    </button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <div class="w-full flex justify-center py-8 opacity-50">
+        <span class="material-symbols-outlined text-outline text-display" style="font-variation-settings: 'FILL' 0;" aria-hidden="true">eco</span>
+    </div>
+
+    <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg scroll-mt-24" id="poaceae">
+        <div class="mb-stack-md flex flex-col items-center text-center max-w-3xl mx-auto">
+            <span class="font-label-md text-label-md text-secondary uppercase">Ordem Poales</span>
+            <h2 class="font-display text-headline-lg text-on-background mt-2 mb-2">Sobre as Poaceae</h2>
+            <div class="font-display text-headline-md text-secondary italic mb-4">Gramineae A. L. de Jussieu</div>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+                Família das gramíneas, com arroz, milho, trigo, cevada, aveia, cana-de-açúcar, bambus e muitas espécies forrageiras.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300 border border-outline-variant/30">
+                <div class="h-48 overflow-hidden">
+                    <img alt="Gramíneas verdes representando a família Poaceae" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLv9AsJEIYJpTLDAeQy4s9hZusDhVBwDqMn4vy0Hin3C6T2rJGSEbAlV4mot82YJ3_XjNbQdW2_lJ-bt7ZkkXXNM23h5MFVO6v_gvBPoJu3Vn7--K5Zwlun_FISukd-vk5IUdLBh9yeWRqrrpkKLQGaQTpzN2TGoWSpqs_tpjWj661Wqguk0ZtKgADOr0v1_NcUKvXUkhU3ZPtaE8Y8xAVJiIlTf2VvvsufMYR7pWAisws2jf7eoiwQFulY"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-headline-md text-headline-md text-on-background mb-3">Informações gerais</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Introdução sobre feijão e arroz, distribuição cosmopolita, nomenclatura e filogenia das gramíneas.</p>
+                    <button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalPoaceaeInfo')">
+                        <span>Abrir ficha</span>
+                        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                    </button>
+                </div>
+            </article>
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300 border border-outline-variant/30">
+                <div class="h-48 overflow-hidden">
+                    <img alt="Diagrama botânico de caule, folhas e raízes de uma gramínea" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuMNbDgygfWQNHh1qt-yqDsXP7V9-3B_WTUBfr9WydAbdW--tsQFDnqkIb0OSfdCfUlly6ACsNhdIKBVzO5JU_EfGcvG8WyppT6d8lu4wX4kIvpduAloYmtzNsnB3o4J0Igm3F_eI8eJZfqWi5cfSzlUahQSzo2T86asHHAXfBc6QxC7iiwJMADYQSydh8JCYg8h0yoOFnCXuyVlnFOPkn-S5NGtWDvDfzfA_77Q_CUS9XrsPSOJELIAE8"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-headline-md text-headline-md text-on-background mb-3">Morfologia</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Colmo, bainha, lígula, lâmina, espigueta, lodículas, cariopse e comparação entre subfamílias.</p>
+                    <button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalPoaceaeMorfologia')">
+                        <span>Abrir ficha</span>
+                        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                    </button>
+                </div>
+            </article>
+            <article class="bg-surface-container-lowest rounded-lg overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300 border border-outline-variant/30">
+                <div class="h-48 overflow-hidden">
+                    <img alt="Campo de gramíneas douradas em área aberta" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLt6VfWDlovSZQbK-YCC8RsnOxhmVTHq1rifZftLu9D0O5ibq9-Mtk7JiMOw8z7SZZFbMgWJeXfdvrGnRx45JtSj8bjzFYYsRXDyMbC_2qOZgYC5NKZJ9I1fOdbuA5tv0Pkekqm55DqNz2qjcBkg4Qnu_otlhB19d3gF5G9aXEpTbY-9PqOmofO3x1xHsttnA2OokXWMD0BOz7Wlb43jWdG0OivUvAiPCMZvYjQzx0egLIH3I4gshoyziA"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-headline-md text-headline-md text-on-background mb-3">Importância e curiosidades</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Cereais, usos industriais, papel ecológico, resistência ao fogo, fotossíntese C4 e bambus.</p>
+                    <button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalPoaceaeImportancia')">
+                        <span>Abrir ficha</span>
+                        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                    </button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg border-t border-outline-variant/30 mt-stack-lg scroll-mt-24" id="referencias">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-display text-headline-lg text-on-background mb-4 text-center">Referências gerais</h2>
+            <div class="bg-surface-container-low border-l-4 border-secondary p-6 rounded-r-lg mb-8 shadow-sm">
+                <p class="font-body-md text-body-md text-on-surface-variant italic">
+                    As referências abaixo consolidam a bibliografia usada nos textos de Fabaceae e Poaceae. As fontes de imagens aparecem também dentro das fichas detalhadas.
                 </p>
-<div class="mt-4">
-<a class="inline-flex items-center justify-center bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded-lg shadow-sm hover:bg-primary-container transition-colors gap-2" href="#fabaceae">
-<span>Iniciar Exploração</span>
-<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
-</a>
-</div>
-</div>
-<div class="w-full rounded-2xl overflow-hidden botanical-shadow relative aspect-[4/3] md:aspect-auto md:h-full">
-<img alt="" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AP1WRLvjcmc0m_U0zWCHsD3Cbg31fsSiWmZgU0f8JR8wynZ4606tfKJcfDCf7nYZg98ZQXjjqXDGjtFgEMS6j1lkGgCE68OUuM_CY6ZlCyKkRWjNcSFo7jqeEZo_GMILwfPCPsFoyX2npc5NBLw_6ATUDRSMP0XKnPPcKqY5FDm62ZsE2d3UBtX-PzkvgfPE681VLUptWh07izsL4wknMLxvz_6DE_Nl2b1MEFdzLpWcezjIByw_U52rlfGZsw"/>
-<div class="absolute inset-0 bg-gradient-to-tr from-surface-container-low/20 to-transparent mix-blend-overlay rounded-2xl pointer-events-none"></div>
-</div>
-</section>
-<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg" id="fabaceae">
-<div class="mb-stack-md flex flex-col items-center text-center max-w-2xl mx-auto">
-<h2 class="font-display text-headline-lg text-on-background mb-2">Sobre as Fabaceae</h2>
-<div class="font-display text-headline-md text-secondary italic mb-4">Leguminosae A. L. de Jussieu</div>
-<p class="font-body-md text-body-md text-on-surface-variant">Família das leguminosas. Exemplo: feijão — subfamília Faboideae.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
-<div class="h-48 overflow-hidden relative">
-<img class="w-full h-full object-cover" data-alt="A detailed, vintage-style botanical illustration of a legume plant, featuring delicate green leaves, small white and purple flowers, and a detailed cross-section of a seed pod. The illustration is set against a textured, light beige parchment paper background, evoking the feel of an antique naturalist's field journal. Soft, natural lighting highlights the organic shapes and earthy green and brown tones." src="https://lh3.googleusercontent.com/aida/AP1WRLvmZOIIj2tKF7VdlwWSUfGqw_sX-UczIjkDhTHl7eu1JwTzQa4CwIUE_f74R_UHoSC5xfhYxWlVOZCRRiGFOziFDqTWgwAOj-NHNuiF2xvXCF4T2lK0zxUCpp8zNHk2HMssOa63yVv1mvytRynrZcex14L_BKQlqpzZSKAKZrMvvBrLGSBynD50VJRV1t7wQkbi70OzWc2xmSCE_PLLiM9nl5JdKqRECIY0qcltPOnmv1xP1QIFbd_i9A"/>
-</div>
-<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
-<h3 class="font-headline-md text-headline-md text-on-background mb-3">Informações gerais</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
-<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalA')">
-<span>Saiba</span>
-<span class="material-symbols-outlined text-[16px]">add</span>
-</button>
-</div>
-</div>
-<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
-<div class="h-48 overflow-hidden relative">
-<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvqUljk6-SeQ9p6rb64_l_sf8AlP9LJhbkWW-3uv53mkI7yXB83E6n6_qOQFU9JYx8R9opLloUbxFMTy6uO1CO1ZrACadYNMZO5kdrkkI5dSPviCT22UB-Ntx_KiqwpdylNxB1NcWDjx7a74E8c5YerphfjrbvCWAXh5Bo569rdP7qY_P3kcnkvcA6CONnN9Y4JGWYlvgk5-g271NMwGbBtMgzjggx3tQGOtoXe_EurA3gDYgLPFd2U1w"/>
-</div>
-<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
-<h3 class="font-headline-md text-headline-md text-on-background mb-3">Morfologia</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
-<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalB')">
-<span>Saiba</span>
-<span class="material-symbols-outlined text-[16px]">add</span>
-</button>
-</div>
-</div>
-<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
-<div class="h-48 overflow-hidden relative">
-<img class="w-full h-full object-cover" data-alt="A close-up, macro-style illustration of a diverse collection of legume seeds and beans arranged artistically on a rustic wooden table. The composition includes vibrant red kidney beans, speckled pinto beans, and bright green peas, all illuminated by warm, diffused sunlight streaming through a nearby window. The scene captures a tactile, organic aesthetic typical of botanical studies." src="https://lh3.googleusercontent.com/aida/AP1WRLtGrx9jjHEWF6jEE1TVZcakVQXlBzmCJZUdqKTO0XQMxQeuT7m0q5mA-LSExkBfWvhBW0-83OLKaSm_NdAgZWxHwszxVmNvzXwGAf8C6KjCIwruNIVUB8-vHxy1rBSnK4x3mcjQaGU5V6Zsmm6uHa641A27bkmhdPtatat2ICWs0AZo4LMrzqHLC7AR077giAwK4lDsLeKktQsVfAabbJJHW6SMiKWfvzHr0G12-ZenArhdXjFsP0_uHg"/>
-</div>
-<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
-<h3 class="font-headline-md text-headline-md text-on-background mb-3">Curiosidades</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
-<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalC')">
-<span>Saiba</span>
-<span class="material-symbols-outlined text-[16px]">add</span>
-</button>
-</div>
-</div>
-</div>
-</section>
-<div class="w-full flex justify-center py-8 opacity-50">
-<span class="material-symbols-outlined text-outline text-display" style="font-variation-settings: 'FILL' 0;">eco</span>
-</div>
-<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg" id="poaceae">
-<div class="mb-stack-md flex flex-col items-center text-center max-w-2xl mx-auto">
-<h2 class="font-display text-headline-lg text-on-background mb-2">Sobre as Poaceae</h2>
-<div class="font-display text-headline-md text-secondary italic mb-4">Gramineae A. L. de Jussieu</div>
-<p class="font-body-md text-body-md text-on-surface-variant">Família das gramíneas. Exemplo: arroz — subfamília Ehrhartoideae.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
-<div class="h-48 overflow-hidden relative">
-<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLv9AsJEIYJpTLDAeQy4s9hZusDhVBwDqMn4vy0Hin3C6T2rJGSEbAlV4mot82YJ3_XjNbQdW2_lJ-bt7ZkkXXNM23h5MFVO6v_gvBPoJu3Vn7--K5Zwlun_FISukd-vk5IUdLBh9yeWRqrrpkKLQGaQTpzN2TGoWSpqs_tpjWj661Wqguk0ZtKgADOr0v1_NcUKvXUkhU3ZPtaE8Y8xAVJiIlTf2VvvsufMYR7pWAisws2jf7eoiwQFulY"/>
-</div>
-<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
-<h3 class="font-headline-md text-headline-md text-on-background mb-3">Informações gerais</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
-<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalA')">
-<span>Saiba</span>
-<span class="material-symbols-outlined text-[16px]">add</span>
-</button>
-</div>
-</div>
-<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
-<div class="h-48 overflow-hidden relative">
-<img class="w-full h-full object-cover" data-alt="A meticulously detailed scientific diagram of a grass plant stem and root system, drawn in a classic botanical art style. The illustration highlights the intricate fibrous roots, the segmented culm, and a close-up of a ligule, rendered in soft sage greens and earthy browns on a slightly weathered, off-white paper canvas. The mood is academic and deeply grounded in natural history." src="https://lh3.googleusercontent.com/aida/AP1WRLuMNbDgygfWQNHh1qt-yqDsXP7V9-3B_WTUBfr9WydAbdW--tsQFDnqkIb0OSfdCfUlly6ACsNhdIKBVzO5JU_EfGcvG8WyppT6d8lu4wX4kIvpduAloYmtzNsnB3o4J0Igm3F_eI8eJZfqWi5cfSzlUahQSzo2T86asHHAXfBc6QxC7iiwJMADYQSydh8JCYg8h0yoOFnCXuyVlnFOPkn-S5NGtWDvDfzfA_77Q_CUS9XrsPSOJELIAE8"/>
-</div>
-<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
-<h3 class="font-headline-md text-headline-md text-on-background mb-3">Morfologia</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
-<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalB')">
-<span>Saiba</span>
-<span class="material-symbols-outlined text-[16px]">add</span>
-</button>
-</div>
-</div>
-<div class="glass-card rounded-xl overflow-hidden flex flex-col botanical-shadow botanical-hover transition-all duration-300">
-<div class="h-48 overflow-hidden relative">
-<img class="w-full h-full object-cover" data-alt="An artistic, sweeping landscape illustration of a vast, golden wheat field blowing in the wind under a clear blue sky. The scene is rendered in a soft, impressionistic style with visible brushstrokes, emphasizing the movement and texture of the grasses. Warm, golden-hour lighting casts long shadows, creating a serene and expansive natural atmosphere." src="https://lh3.googleusercontent.com/aida/AP1WRLt6VfWDlovSZQbK-YCC8RsnOxhmVTHq1rifZftLu9D0O5ibq9-Mtk7JiMOw8z7SZZFbMgWJeXfdvrGnRx45JtSj8bjzFYYsRXDyMbC_2qOZgYC5NKZJ9I1fOdbuA5tv0Pkekqm55DqNz2qjcBkg4Qnu_otlhB19d3gF5G9aXEpTbY-9PqOmofO3x1xHsttnA2OokXWMD0BOz7Wlb43jWdG0OivUvAiPCMZvYjQzx0egLIH3I4gshoyziA"/>
-</div>
-<div class="p-6 flex flex-col flex-grow bg-surface-container-lowest">
-<h3 class="font-headline-md text-headline-md text-on-background mb-3">Curiosidades</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
-<button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalC')">
-<span>Saiba</span>
-<span class="material-symbols-outlined text-[16px]">add</span>
-</button>
-</div>
-</div>
-</div>
-</section>
-<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg border-t border-outline-variant/20 mt-stack-lg" id="referencias">
-<div class="max-w-3xl mx-auto">
-<h2 class="font-display text-headline-lg text-on-background mb-4 text-center">Referências gerais</h2>
-<div class="bg-surface-container-low border-l-4 border-secondary p-6 rounded-r-lg mb-8 shadow-sm">
-<p class="font-body-md text-body-md text-on-surface-variant italic">
-                        As referências listadas abaixo representam a bibliografia base do projeto. Para fontes específicas de cada tópico (morfologia, curiosidades, etc.), consulte o bloco 'Referências desta seção' disponível ao final de cada janela detalhada.
-                    </p>
-</div>
-<ul class="space-y-4">
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-secondary text-[20px] mt-1" style="font-variation-settings: 'FILL' 1;">park</span>
-<span class="font-body-md text-body-md text-on-background">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</span>
-</li>
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-secondary text-[20px] mt-1" style="font-variation-settings: 'FILL' 1;">park</span>
-<span class="font-body-md text-body-md text-on-background">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</span>
-</li>
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-secondary text-[20px] mt-1" style="font-variation-settings: 'FILL' 1;">park</span>
-<span class="font-body-md text-body-md text-on-background">Sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.</span>
-</li>
-</ul>
-</div>
-</section>
+            </div>
+            <ul class="space-y-4 leaf-list">
+                <li>BRASIL. Ministério da Saúde. <em>Comidas que dão match: arroz e feijão</em>. Brasília, DF: Ministério da Saúde, 2020.</li>
+                <li>CASCUDO, L. C. <em>História da Alimentação no Brasil</em>. São Paulo: Global, 2004.</li>
+                <li>DOMENE, S. M. A.; GHEDINI, N. S. R. V.; STELUTTI, J. Importância nutricional do arroz e do feijão. In: SILVA, O. F.; WANDER, A. E. (org.). <em>Arroz e feijão: tradição e segurança alimentar nas Américas</em>. Santo Antônio de Goiás: Embrapa Arroz e Feijão, 2021.</li>
+                <li>JUDD, W. S.; CAMPBELL, C. S.; KELLOGG, E. A.; STEVENS, P. F.; DONOGHUE, M. J. <em>Sistemática Vegetal: Um Enfoque Filogenético</em>. 3. ed. Porto Alegre: Artmed, 2009.</li>
+                <li>LPWG - Legume Phylogeny Working Group. A new subfamily classification of the Leguminosae based on a taxonomically comprehensive phylogeny. <em>Taxon</em>, v. 66, p. 44-77, 2017.</li>
+                <li>MACÊDO, S. C. F. Arroz, feijão e farinha se transformou no prato tradicional do Brasil. <em>Ecoa UOL</em>, 2021.</li>
+                <li>PEREIRA, J. A. <em>Os arrozes vermelhos Oryza glaberrima Steud. e Oryza sativa L.</em> Teresina: Embrapa Meio-Norte, 2019.</li>
+                <li>SANTOS, W. B. dos et al. Coleta e caracterização das variedades locais de feijão-comum e feijão-caupi da agricultura familiar do Acre. In: FONTES, E. M. G. (org.). <em>Recursos genéticos vegetais na Amazônia Ocidental</em>. Rio Branco: Embrapa Acre, 2015.</li>
+                <li>SOUZA, V. C.; LORENZI, H. <em>Botânica Sistemática: Guia Ilustrado para Identificação das Famílias de Angiospermas da Flora Brasileira</em>, baseado em APG II. Nova Odessa: Instituto Plantarum.</li>
+            </ul>
+        </div>
+    </section>
 </main>
-<footer class="bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/20 py-stack-md mt-12 w-full" id="dados">
-<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-stack-md max-w-container-max mx-auto gap-stack-md md:gap-0">
-<div class="flex flex-col gap-2 items-center md:items-start">
-<span class="font-display text-headline-md text-primary dark:text-primary-fixed-dim">Angiospermas em Foco</span>
-<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim opacity-80 hover:opacity-100 transition-opacity">© 2024 Angiospermas em Foco. Todos os direitos reservados.</span>
-</div>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center md:text-left">
-<div class="flex flex-col gap-1">
-<span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-1">Integrantes</span>
-<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Lorem Ipsum</span>
-<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Dolor Sit Amet</span>
-</div>
-<div class="flex flex-col gap-1">
-<span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-1">Disciplina</span>
-<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Botânica Sistemática</span>
-<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">BIO-101</span>
-</div>
-<div class="flex flex-col gap-1">
-<span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-1">Instituição</span>
-<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Universidade Federal</span>
-<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Instituto de Biologia</span>
-</div>
-<div class="flex flex-col gap-1">
-<span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-1">Professor</span>
-<span class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim hover:text-secondary transition-colors">Dr. Consectetur</span>
-</div>
-</div>
-</div>
+
+<footer class="bg-surface-container-low border-t border-outline-variant/30 py-stack-md mt-12 w-full scroll-mt-24" id="dados">
+    <div class="flex flex-col lg:flex-row justify-between items-start px-margin-mobile md:px-margin-desktop py-stack-md max-w-container-max mx-auto gap-stack-md">
+        <div class="flex flex-col gap-2">
+            <span class="font-display text-headline-md text-primary">Angiospermas em Foco</span>
+            <span class="font-caption text-caption text-secondary">Feira de Santana - Bahia, 2026</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-left">
+            <div class="flex flex-col gap-1">
+                <span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-1">Integrantes</span>
+                <span class="font-caption text-caption text-secondary">Julia Figueredo Peruna</span>
+                <span class="font-caption text-caption text-secondary">Kauã dos Santos Barbosa</span>
+            </div>
+            <div class="flex flex-col gap-1">
+                <span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-1">Disciplina</span>
+                <span class="font-caption text-caption text-secondary">Sistemática Vegetal - Embriófitas</span>
+                <span class="font-caption text-caption text-secondary">Licenciatura em Ciências Biológicas</span>
+            </div>
+            <div class="flex flex-col gap-1">
+                <span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-1">Instituição</span>
+                <span class="font-caption text-caption text-secondary">Universidade Estadual de Feira de Santana</span>
+                <span class="font-caption text-caption text-secondary">UEFS</span>
+            </div>
+            <div class="flex flex-col gap-1">
+                <span class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-1">Famílias</span>
+                <span class="font-caption text-caption text-secondary">Fabaceae / Leguminosae</span>
+                <span class="font-caption text-caption text-secondary">Poaceae / Gramineae</span>
+            </div>
+        </div>
+    </div>
 </footer>
+
 <div class="fixed inset-0 bg-on-background/40 backdrop-blur-sm z-[100] hidden flex items-center justify-center p-4 md:p-8 opacity-0 transition-opacity duration-300" id="modalOverlay">
-<div class="bg-surface-container-lowest w-full max-w-4xl max-h-[90vh] rounded-2xl shadow-2xl flex flex-col hidden transform scale-95 transition-transform duration-300 relative overflow-hidden" id="modalA">
-<div class="flex justify-between items-center p-6 border-b border-outline-variant/20 bg-surface">
-<h3 class="font-display text-headline-md text-primary">Informações Gerais</h3>
-<button class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
-<span class="material-symbols-outlined">close</span>
-</button>
+    <article class="bg-surface-container-lowest w-full max-w-5xl max-h-[90vh] rounded-lg shadow-2xl flex flex-col hidden transform scale-95 opacity-0 transition-all duration-300 relative overflow-hidden" id="modalFabaceaeInfo">
+        <div class="flex justify-between items-center p-6 border-b border-outline-variant/30 bg-surface">
+            <div>
+                <span class="font-label-md text-label-md text-secondary uppercase">Fabaceae</span>
+                <h3 class="font-display text-headline-md text-primary">Informações Gerais</h3>
+            </div>
+            <button aria-label="Fechar janela" class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow bg-background modal-copy">
+            <div class="grid grid-cols-1 lg:grid-cols-[1fr_0.8fr] gap-gutter">
+                <div>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Família Leguminosae / Fabaceae</h4>
+                    <p>A família Leguminosae, também chamada de Fabaceae, pertence à ordem Fabales e é uma das famílias mais importantes das angiospermas. Reúne plantas conhecidas como feijão, soja, ervilha, amendoim, jurema, angico, pau-brasil, flamboyant e pata-de-vaca. Seus representantes podem ser árvores, arbustos, ervas ou trepadeiras.</p>
+                    <h5 class="font-headline-md text-headline-md text-on-background mt-6 mb-2">Nomenclatura</h5>
+                    <p>O nome Fabaceae segue a regra dos nomes botânicos terminados em "-aceae", derivado do gênero <em>Faba</em>. Leguminosae é o nome tradicional, igualmente aceito pela nomenclatura botânica vigente. Em estudos filogenéticos recentes, muitos autores preferem Leguminosae por evidenciar o grupo como uma única família natural.</p>
+                    <h5 class="font-headline-md text-headline-md text-on-background mt-6 mb-2">Classificação e filogenia</h5>
+                    <p>Tradicionalmente, a família era dividida em Caesalpinioideae, Mimosoideae e Faboideae. A classificação moderna do LPWG (2017) reconhece seis subfamílias e inclui a antiga Mimosoideae dentro de Caesalpinioideae em sentido amplo.</p>
+                </div>
+                <figure class="rounded-lg overflow-hidden botanical-shadow bg-surface-container-low border border-outline-variant/30">
+                    <img alt="Leguminosa representativa da família Fabaceae" class="w-full h-72 lg:h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvmZOIIj2tKF7VdlwWSUfGqw_sX-UczIjkDhTHl7eu1JwTzQa4CwIUE_f74R_UHoSC5xfhYxWlVOZCRRiGFOziFDqTWgwAOj-NHNuiF2xvXCF4T2lK0zxUCpp8zNHk2HMssOa63yVv1mvytRynrZcex14L_BKQlqpzZSKAKZrMvvBrLGSBynD50VJRV1t7wQkbi70OzWc2xmSCE_PLLiM9nl5JdKqRECIY0qcltPOnmv1xP1QIFbd_i9A"/>
+                    <figcaption class="p-4 font-caption text-caption text-on-surface-variant">Imagem representativa da família Fabaceae.</figcaption>
+                </figure>
+            </div>
+
+            <div class="mt-8 overflow-x-auto rounded-lg border border-outline-variant/30">
+                <table class="w-full text-left border-collapse min-w-[760px]">
+                    <thead>
+                        <tr class="bg-surface-container-low border-b border-outline-variant/30">
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Subfamília</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Diversidade aproximada</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Distribuição / observação</th>
+                        </tr>
+                    </thead>
+                    <tbody class="font-body-md text-body-md text-on-surface-variant">
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-4 font-medium text-on-background">Detarioideae</td><td class="p-4">84 gêneros / ca. 760 espécies</td><td class="p-4">Pantropical</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-low/50"><td class="p-4 font-medium text-on-background">Cercidoideae</td><td class="p-4">12 gêneros / ca. 335 espécies</td><td class="p-4">Pantropical e temperada</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-4 font-medium text-on-background">Duparquetioideae</td><td class="p-4">1 gênero / 1 espécie</td><td class="p-4">África Ocidental e Central</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-low/50"><td class="p-4 font-medium text-on-background">Dialioideae</td><td class="p-4">17 gêneros / ca. 85 espécies</td><td class="p-4">Pantropical</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-4 font-medium text-on-background">Caesalpinioideae s.l.</td><td class="p-4">150 gêneros / ca. 4.400 espécies</td><td class="p-4">Inclui o clado mimosoide</td></tr>
+                        <tr class="bg-surface-container-low/50"><td class="p-4 font-medium text-on-background">Papilionoideae / Faboideae</td><td class="p-4">502 gêneros / ca. 14.000 espécies</td><td class="p-4">Cosmopolita</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-8 bg-surface-container-low p-6 rounded-lg border-l-4 border-secondary">
+                <h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-3">Imagens indicadas para esta ficha</h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 font-caption text-caption text-on-surface-variant">
+                    <p><strong>Inflorescências de Mimosoideae.</strong> Grupo tradicional de Fabaceae caracterizado por flores pequenas reunidas em capítulos globosos e por numerosos estames longos e vistosos. Fonte: Dreamstime, imagem "Flor de Mimosoideae", ID 98412148. Autor: Tin Nguyen Chon.</p>
+                    <p><strong><em>Senna pendula</em>.</strong> Representante de Caesalpinioideae, com pétalas amarelas vistosas, simetria irregular e ausência de quilha típica de Faboideae. Fonte: Legume Data Portal. Foto: Luciano P. de Queiroz.</p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="bg-surface-container-lowest w-full max-w-5xl max-h-[90vh] rounded-lg shadow-2xl flex flex-col hidden transform scale-95 opacity-0 transition-all duration-300 relative overflow-hidden" id="modalFabaceaeMorfologia">
+        <div class="flex justify-between items-center p-6 border-b border-outline-variant/30 bg-surface">
+            <div>
+                <span class="font-label-md text-label-md text-secondary uppercase">Fabaceae</span>
+                <h3 class="font-display text-headline-md text-primary">Morfologia</h3>
+            </div>
+            <button aria-label="Fechar janela" class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow bg-background modal-copy">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+                <div class="lg:col-span-2">
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Caracteres diagnósticos</h4>
+                    <ul class="leaf-list space-y-3 text-on-surface-variant">
+                        <li>Hábito variado: árvores, arbustos, ervas ou trepadeiras.</li>
+                        <li>Folhas geralmente compostas, alternas, com estípulas e muitas vezes com pulvinos relacionados ao movimento dos folíolos.</li>
+                        <li>Flores diclamídeas, ovário súpero, gineceu geralmente unicarpelar e anteras normalmente rimosas.</li>
+                        <li>Fruto geralmente do tipo legume, a vagem, com sementes de testa frequentemente dura.</li>
+                        <li>Em muitas espécies há associação com bactérias fixadoras de nitrogênio em nódulos radiculares.</li>
+                    </ul>
+                </div>
+                <figure class="rounded-lg overflow-hidden botanical-shadow bg-surface-container-low border border-outline-variant/30">
+                    <img alt="Flor de Fabaceae com estruturas reprodutivas em destaque" class="w-full h-72 object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvqUljk6-SeQ9p6rb64_l_sf8AlP9LJhbkWW-3uv53mkI7yXB83E6n6_qOQFU9JYx8R9opLloUbxFMTy6uO1CO1ZrACadYNMZO5kdrkkI5dSPviCT22UB-Ntx_KiqwpdylNxB1NcWDjx7a74E8c5YerphfjrbvCWAXh5Bo569rdP7qY_P3kcnkvcA6CONnN9Y4JGWYlvgk5-g271NMwGbBtMgzjggx3tQGOtoXe_EurA3gDYgLPFd2U1w"/>
+                    <figcaption class="p-4 font-caption text-caption text-on-surface-variant">Flor representativa para estudo de estruturas florais da família.</figcaption>
+                </figure>
+            </div>
+
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                <section class="bg-surface-container-low p-5 rounded-lg border border-outline-variant/30">
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Faboideae / Papilionoideae</h4>
+                    <p>Flores geralmente zigomorfas, com corola papilionácea. O estandarte atrai polinizadores, as alas auxiliam o pouso e a quilha protege androceu e gineceu. O androceu costuma ter 10 estames, frequentemente no padrão diadélfio (9) + 1.</p>
+                    <p class="font-caption text-caption text-on-surface-variant mt-3">Exemplos: feijão, soja, ervilha, amendoim, crotalária, tremoço, glicínia.</p>
+                </section>
+                <section class="bg-surface-container-low p-5 rounded-lg border border-outline-variant/30">
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Mimosoideae</h4>
+                    <p>Flores pequenas em capítulos globosos ou espigas. O elemento mais vistoso são os estames longos, numerosos e coloridos, não as pétalas. O pólen é frequentemente organizado em políades ou tétrades.</p>
+                    <p class="font-caption text-caption text-on-surface-variant mt-3">Exemplos: <em>Mimosa</em>, <em>Acacia</em>, ingá, calliandra, jurema, angico.</p>
+                </section>
+                <section class="bg-surface-container-low p-5 rounded-lg border border-outline-variant/30">
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Caesalpinioideae</h4>
+                    <p>Flores geralmente vistosas, muitas vezes zigomorfas, mas sem a organização típica das Faboideae. A corola costuma ter prefloração imbricada e pétalas de formas variadas.</p>
+                    <p class="font-caption text-caption text-on-surface-variant mt-3">Exemplos: pau-brasil, flamboyant, cássia, sena, tamarindo, pata-de-vaca.</p>
+                </section>
+            </div>
+
+            <div class="mt-8">
+                <h4 class="font-headline-md text-headline-md text-on-background mb-3">Formação do fruto - o legume</h4>
+                <p>O legume é o fruto típico das Fabaceae e se origina exclusivamente do ovário da flor. Após a fecundação, os óvulos fecundados formam as sementes e a parede do ovário forma a vagem. A quilha, formada por pétalas, auxilia a polinização, mas não participa da formação do fruto.</p>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-3 mt-4">
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-4"><strong>Legume típico</strong><br/><span class="text-on-surface-variant">Fruto seco, deiscente por duas suturas.</span></div>
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-4"><strong>Lomento</strong><br/><span class="text-on-surface-variant">Fragmenta-se em artículos com uma semente.</span></div>
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-4"><strong>Folículo</strong><br/><span class="text-on-surface-variant">Deiscente por apenas uma sutura.</span></div>
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-4"><strong>Variações</strong><br/><span class="text-on-surface-variant">Cápsula indeiscente, aquênio, drupa ou sâmara.</span></div>
+                </div>
+            </div>
+
+            <div class="mt-8 overflow-x-auto rounded-lg border border-outline-variant/30">
+                <table class="w-full text-left border-collapse min-w-[860px]">
+                    <thead>
+                        <tr class="bg-surface-container-low border-b border-outline-variant/30">
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Caractere</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Mimosoideae</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Caesalpinioideae</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Faboideae</th>
+                        </tr>
+                    </thead>
+                    <tbody class="font-body-md text-body-md text-on-surface-variant">
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-4 font-medium text-on-background">Folhas</td><td class="p-4">Geralmente bipinado-compostas</td><td class="p-4">Pinado ou bipinado-compostas</td><td class="p-4">Pinado-compostas a trifolioladas</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-low/50"><td class="p-4 font-medium text-on-background">Corola</td><td class="p-4">Valvar</td><td class="p-4">Imbricada</td><td class="p-4">Imbricada, com quilha</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-4 font-medium text-on-background">Estames</td><td class="p-4">Vistosos, longos e numerosos</td><td class="p-4">Geralmente não vistosos</td><td class="p-4">Não vistosos; geralmente (9) + 1</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-low/50"><td class="p-4 font-medium text-on-background">Simetria floral</td><td class="p-4">Actinomorfa</td><td class="p-4">Zigomorfa</td><td class="p-4">Zigomorfa, papilionácea</td></tr>
+                        <tr class="bg-surface-container-lowest"><td class="p-4 font-medium text-on-background">Pleurograma</td><td class="p-4">Presente</td><td class="p-4">Geralmente ausente</td><td class="p-4">Ausente</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-8 bg-surface-container-low p-6 rounded-lg border-l-4 border-secondary">
+                <h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-3">Imagens indicadas para morfologia</h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 font-caption text-caption text-on-surface-variant">
+                    <p><strong>Morfologia floral de Faboideae/Papilionoideae.</strong> Figura com estruturas como estandarte, alas, quilha, estames diadélficos, tubo estaminal, ovário e placentação marginal. Fonte: Simpson, M. G. <em>Plant Systematics</em>, 2. ed., 2010, via ScienceDirect Topics.</p>
+                    <p><strong>Frutos do tipo legume em <em>Phaseolus vulgaris</em> L.</strong> A parede do ovário origina a vagem, enquanto os óvulos fecundados formam as sementes. Fonte: Jardim Cor, página "Família Fabaceae (Leguminosae)".</p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <article class="bg-surface-container-lowest w-full max-w-5xl max-h-[90vh] rounded-lg shadow-2xl flex flex-col hidden transform scale-95 opacity-0 transition-all duration-300 relative overflow-hidden" id="modalFabaceaeIdentificacao">
+        <div class="flex justify-between items-center p-6 border-b border-outline-variant/30 bg-surface">
+            <div>
+                <span class="font-label-md text-label-md text-secondary uppercase">Fabaceae</span>
+                <h3 class="font-display text-headline-md text-primary">Identificação e importância</h3>
+            </div>
+            <button aria-label="Fechar janela" class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow bg-background modal-copy">
+            <h4 class="font-headline-md text-headline-md text-on-background mb-3">Chave dicotômica para identificação</h4>
+            <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5">
+                <ol class="space-y-2 text-on-surface-variant list-decimal list-inside">
+                    <li>Flores diclamídeas e não dispostas em capítulos.</li>
+                    <li>Flores heteroclamídeas, com ovário súpero.</li>
+                    <li>Plantas terrestres, folhas alternas e folíolos peninérveos.</li>
+                    <li>Anteras rimosas e flor com um único pistilo.</li>
+                    <li>Plantas com estípulas não transformadas em ócrea.</li>
+                    <li>Folhas compostas: Fabaceae (Leguminosae).</li>
+                </ol>
+                <p class="mt-4 text-on-surface-variant">Caminho alternativo destacado no material: flores com dois ou mais pistilos, folhas alternas não espiralizadas, folhas sem pontuações translúcidas e pétala única em flores zigomorfas também conduzem a Fabaceae.</p>
+            </div>
+
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                <section>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Glossário</h4>
+                    <ul class="leaf-list space-y-3 text-on-surface-variant">
+                        <li><strong>Flores diclamídeas:</strong> flores com cálice e corola diferenciados.</li>
+                        <li><strong>Flores heteroclamídeas:</strong> cálice e corola morfologicamente distintos entre si.</li>
+                        <li><strong>Anteras rimosas:</strong> anteras que se abrem por fendas longitudinais.</li>
+                        <li><strong>Ócrea:</strong> bainha membranosa que envolve o caule acima do nó.</li>
+                        <li><strong>Flores zigomorfas:</strong> flores com simetria bilateral.</li>
+                    </ul>
+                </section>
+                <section>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Importância econômica e ecológica</h4>
+                    <ul class="leaf-list space-y-3 text-on-surface-variant">
+                        <li><strong>Alimentação humana:</strong> feijão, soja, ervilha, lentilha, grão-de-bico, fava e amendoim.</li>
+                        <li><strong>Agricultura:</strong> adubo verde, forragem, cobertura do solo e fixação biológica de nitrogênio.</li>
+                        <li><strong>Recuperação ambiental:</strong> ciclagem de nutrientes e enriquecimento do solo em áreas degradadas.</li>
+                        <li><strong>Uso madeireiro e ornamental:</strong> angico, pau-brasil, flamboyant, pata-de-vaca, sibipiruna e glicínia.</li>
+                    </ul>
+                </section>
+            </div>
+
+            <div class="mt-8 bg-surface-container-low p-6 rounded-lg border-l-4 border-secondary">
+                <h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-3">Imagem indicada para importância alimentar</h4>
+                <p class="font-caption text-caption text-on-surface-variant"><strong>Grãos comestíveis de leguminosas.</strong> Feijões, lentilhas, ervilhas e grão-de-bico, sementes ricas em proteínas, carboidratos, ferro e outros nutrientes. Fonte: MGT Nutri, página "Leguminosas: Importância na Alimentação Humana".</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="bg-surface-container-lowest w-full max-w-5xl max-h-[90vh] rounded-lg shadow-2xl flex flex-col hidden transform scale-95 opacity-0 transition-all duration-300 relative overflow-hidden" id="modalPoaceaeInfo">
+        <div class="flex justify-between items-center p-6 border-b border-outline-variant/30 bg-surface">
+            <div>
+                <span class="font-label-md text-label-md text-secondary uppercase">Poaceae</span>
+                <h3 class="font-display text-headline-md text-primary">Informações Gerais</h3>
+            </div>
+            <button aria-label="Fechar janela" class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow bg-background modal-copy">
+            <div class="grid grid-cols-1 lg:grid-cols-[1fr_0.8fr] gap-gutter">
+                <div>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Feijão e arroz: o prato do povo brasileiro</h4>
+                    <p>A combinação de feijão com arroz se consolidou historicamente no Brasil. O feijão já era consumido pelos povos originários com mandioca e derivados; o arroz foi introduzido durante a colonização portuguesa e se tornou um dos principais acompanhamentos da alimentação nacional.</p>
+                    <p>O feijão comum, <em>Phaseolus vulgaris</em>, pertence à família Fabaceae. O arroz, com destaque para <em>Oryza sativa</em> e <em>Oryza glaberrima</em>, pertence à família Poaceae, subfamília Ehrhartoideae.</p>
+                    <p>Juntos, feijão e arroz fornecem carboidratos, fibras e proteínas com perfis complementares de aminoácidos: o arroz tem mais aminoácidos sulfurados e menos lisina; o feijão tem mais lisina e menos aminoácidos sulfurados.</p>
+                </div>
+                <figure class="rounded-lg overflow-hidden botanical-shadow bg-surface-container-low border border-outline-variant/30">
+                    <img alt="Gramínea representativa da família Poaceae" class="w-full h-72 lg:h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLv9AsJEIYJpTLDAeQy4s9hZusDhVBwDqMn4vy0Hin3C6T2rJGSEbAlV4mot82YJ3_XjNbQdW2_lJ-bt7ZkkXXNM23h5MFVO6v_gvBPoJu3Vn7--K5Zwlun_FISukd-vk5IUdLBh9yeWRqrrpkKLQGaQTpzN2TGoWSpqs_tpjWj661Wqguk0ZtKgADOr0v1_NcUKvXUkhU3ZPtaE8Y8xAVJiIlTf2VvvsufMYR7pWAisws2jf7eoiwQFulY"/>
+                    <figcaption class="p-4 font-caption text-caption text-on-surface-variant">Fonte: Foto: BOULENGER Xavier / Shutterstock.com</figcaption>
+                </figure>
+            </div>
+
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                <section>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Família Poaceae / Gramineae</h4>
+                    <p>Poaceae é a família das gramíneas, um dos grupos de plantas mais importantes do planeta do ponto de vista ecológico e econômico. São majoritariamente ervas com crescimento rizomatoso, mas incluem formas arbóreas como os bambus, que podem alcançar cerca de 40 metros.</p>
+                    <p>A família tem cerca de 650 gêneros e aproximadamente 9.700 espécies, com distribuição cosmopolita. Ocorre em desertos, ambientes marinhos, grandes altitudes, florestas tropicais, campos abertos e regiões árticas.</p>
+                </section>
+                <section>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Nomenclatura e filogenia</h4>
+                    <p>O nome Poaceae foi proposto por Barnhart (1895), derivado do gênero tipo <em>Poa</em>. Gramineae, proposto por A. L. de Jussieu em 1789, é mais antigo e também aceito pela nomenclatura botânica.</p>
+                    <p>A monofilia da família é sustentada por perianto reduzido, fruto cariopse, escutelo lateral e evidências moleculares. O GPWG (2001) reconheceu 12 subfamílias organizadas em clados como PACCAD e BEP, além de linhagens basais.</p>
+                </section>
+            </div>
+
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5">
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-2">Clado PACCAD</h4>
+                    <p class="text-on-surface-variant">Panicoideae, Arundinoideae, Centothecoideae, Aristidoideae, Danthonioideae e Chloridoideae.</p>
+                </div>
+                <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5">
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-2">Clado BEP</h4>
+                    <p class="text-on-surface-variant">Bambusoideae s.s., Ehrhartoideae e Pooideae.</p>
+                </div>
+                <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5">
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-2">Subfamílias basais</h4>
+                    <p class="text-on-surface-variant">Anomochlooideae, Pharoideae e Puelioideae, reunindo poucas espécies em relação ao total da família.</p>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-surface-container-low p-6 rounded-lg border-l-4 border-secondary">
+                <h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-3">Imagem indicada para classificação</h4>
+                <p class="font-caption text-caption text-on-surface-variant"><strong>Figura 1: Filogenia das subfamílias de Poaceae.</strong> Fonte: Clarck et al. 1995; Grass Phylogeny Working Group (GPWG) 2001, in Judd et al. (2009), <em>Sistemática Vegetal</em>, Fig. 9.36.</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="bg-surface-container-lowest w-full max-w-5xl max-h-[90vh] rounded-lg shadow-2xl flex flex-col hidden transform scale-95 opacity-0 transition-all duration-300 relative overflow-hidden" id="modalPoaceaeMorfologia">
+        <div class="flex justify-between items-center p-6 border-b border-outline-variant/30 bg-surface">
+            <div>
+                <span class="font-label-md text-label-md text-secondary uppercase">Poaceae</span>
+                <h3 class="font-display text-headline-md text-primary">Morfologia</h3>
+            </div>
+            <button aria-label="Fechar janela" class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow bg-background modal-copy">
+            <div class="grid grid-cols-1 lg:grid-cols-[0.8fr_1fr] gap-gutter">
+                <figure class="rounded-lg overflow-hidden botanical-shadow bg-surface-container-low border border-outline-variant/30">
+                    <img alt="Ilustração científica de caule, folhas e sistema radicular de gramínea" class="w-full h-72 lg:h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuMNbDgygfWQNHh1qt-yqDsXP7V9-3B_WTUBfr9WydAbdW--tsQFDnqkIb0OSfdCfUlly6ACsNhdIKBVzO5JU_EfGcvG8WyppT6d8lu4wX4kIvpduAloYmtzNsnB3o4J0Igm3F_eI8eJZfqWi5cfSzlUahQSzo2T86asHHAXfBc6QxC7iiwJMADYQSydh8JCYg8h0yoOFnCXuyVlnFOPkn-S5NGtWDvDfzfA_77Q_CUS9XrsPSOJELIAE8"/>
+                    <figcaption class="p-4 font-caption text-caption text-on-surface-variant">Fonte indicada para morfologia geral: Ilustração: annalisa e marina durante / Shutterstock.com</figcaption>
+                </figure>
+                <div>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Morfologia geral</h4>
+                    <p>A morfologia de Poaceae é altamente especializada e bastante uniforme, facilitando o reconhecimento do grupo.</p>
+                    <ul class="leaf-list space-y-3 text-on-surface-variant mt-4">
+                        <li><strong>Caule:</strong> colmo com nós marcados, seção circular ou elíptica, geralmente oco entre os nós.</li>
+                        <li><strong>Folhas:</strong> alternas, dísticas, com bainha foliar, lígula e lâmina geralmente linear e paralelinérvea.</li>
+                        <li><strong>Inflorescência:</strong> espiga, panícula, cima ou racemo, formada por espiguetas.</li>
+                        <li><strong>Flor:</strong> pequena, sem pétalas coloridas, com lodículas, estames e carpelos, geralmente polinizada pelo vento.</li>
+                        <li><strong>Fruto:</strong> cariopse, com pericarpo fusionado à semente e embrião com escutelo lateral.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                <section class="bg-surface-container-low p-5 rounded-lg border border-outline-variant/30">
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Clado BEP</h4>
+                    <ul class="leaf-list space-y-3 text-on-surface-variant">
+                        <li><strong>Bambusoideae:</strong> inclui bambus herbáceos e lenhosos, principalmente tropicais.</li>
+                        <li><strong>Ehrhartoideae:</strong> inclui Oryzeae, com plantas aquáticas ou de áreas alagadas, como o arroz asiático.</li>
+                        <li><strong>Pooideae:</strong> principalmente temperada, com trigo, cevada, aveia, centeio e gramíneas de gramados.</li>
+                    </ul>
+                </section>
+                <section class="bg-surface-container-low p-5 rounded-lg border border-outline-variant/30">
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Clado PACCAD</h4>
+                    <ul class="leaf-list space-y-3 text-on-surface-variant">
+                        <li><strong>Panicoideae:</strong> tropical ou subtropical, com Andropogoneae e Paniceae; inclui milho e sorgo.</li>
+                        <li><strong>Chloridoideae:</strong> comum em regiões áridas e semiáridas; quase todas as espécies fazem fotossíntese C4.</li>
+                        <li><strong>Arundinoideae s.s.:</strong> plantas geralmente altas, com micropelos bicelulares em forma de domo.</li>
+                    </ul>
+                </section>
+            </div>
+
+            <div class="mt-8 overflow-x-auto rounded-lg border border-outline-variant/30">
+                <table class="w-full text-left border-collapse min-w-[860px]">
+                    <thead>
+                        <tr class="bg-surface-container-low border-b border-outline-variant/30">
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Caractere</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Bambusoideae</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Ehrhartoideae</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Pooideae</th>
+                        </tr>
+                    </thead>
+                    <tbody class="font-body-md text-body-md text-on-surface-variant">
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-4 font-medium text-on-background">Clado</td><td class="p-4">BEP</td><td class="p-4">BEP</td><td class="p-4">BEP</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-low/50"><td class="p-4 font-medium text-on-background">Hábito</td><td class="p-4">Ervas e bambus lenhosos</td><td class="p-4">Ervas, muitas vezes aquáticas</td><td class="p-4">Ervas temperadas</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-4 font-medium text-on-background">Exemplos</td><td class="p-4"><em>Bambusa</em>, <em>Chusquea</em>, <em>Phyllostachys</em></td><td class="p-4"><em>Oryza sativa</em>, <em>Zizania aquatica</em></td><td class="p-4">Trigo, cevada, aveia, centeio, <em>Poa</em>, <em>Festuca</em></td></tr>
+                        <tr class="bg-surface-container-low/50"><td class="p-4 font-medium text-on-background">Fotossíntese</td><td class="p-4">C3</td><td class="p-4">C3</td><td class="p-4">C3</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-6 overflow-x-auto rounded-lg border border-outline-variant/30">
+                <table class="w-full text-left border-collapse min-w-[860px]">
+                    <thead>
+                        <tr class="bg-surface-container-low border-b border-outline-variant/30">
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Caractere</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Panicoideae</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Chloridoideae</th>
+                            <th class="p-4 font-label-md text-label-md text-on-surface">Arundinoideae</th>
+                        </tr>
+                    </thead>
+                    <tbody class="font-body-md text-body-md text-on-surface-variant">
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-4 font-medium text-on-background">Clado</td><td class="p-4">PACCAD</td><td class="p-4">PACCAD</td><td class="p-4">PACCAD</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-low/50"><td class="p-4 font-medium text-on-background">Hábito</td><td class="p-4">Ervas tropicais/subtropicais</td><td class="p-4">Ervas de regiões áridas</td><td class="p-4">Ervas geralmente acima de 1 m</td></tr>
+                        <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-4 font-medium text-on-background">Marcador</td><td class="p-4">Espiguetas frequentemente pareadas</td><td class="p-4">Pelos bicelulares na epiderme foliar</td><td class="p-4">Micropelos bicelulares em forma de domo</td></tr>
+                        <tr class="bg-surface-container-low/50"><td class="p-4 font-medium text-on-background">Exemplos</td><td class="p-4">Milho, sorgo, <em>Paspalum</em>, <em>Setaria</em></td><td class="p-4"><em>Eragrostis</em>, <em>Chloris</em>, <em>Spartina</em></td><td class="p-4"><em>Phragmites</em></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-8 bg-surface-container-low p-6 rounded-lg border-l-4 border-secondary">
+                <h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-3">Imagem indicada para espigueta</h4>
+                <p class="font-caption text-caption text-on-surface-variant"><strong>Ilustração de uma inflorescência e de uma flor das Poaceae.</strong> Fonte: Por Gmihail em Wikipédia em sérvio - Obra do próprio, CC BY-SA 3.0 rs, https://commons.wikimedia.org/w/index.php?curid=35442755</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="bg-surface-container-lowest w-full max-w-5xl max-h-[90vh] rounded-lg shadow-2xl flex flex-col hidden transform scale-95 opacity-0 transition-all duration-300 relative overflow-hidden" id="modalPoaceaeImportancia">
+        <div class="flex justify-between items-center p-6 border-b border-outline-variant/30 bg-surface">
+            <div>
+                <span class="font-label-md text-label-md text-secondary uppercase">Poaceae</span>
+                <h3 class="font-display text-headline-md text-primary">Importância e curiosidades</h3>
+            </div>
+            <button aria-label="Fechar janela" class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow bg-background modal-copy">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter">
+                <section>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Chave dicotômica para identificação</h4>
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5">
+                        <ol class="space-y-2 text-on-surface-variant list-decimal list-inside">
+                            <li>Flores aclamídeas.</li>
+                            <li>Folhas alternas.</li>
+                            <li>Inflorescência de outros tipos.</li>
+                            <li>Folhas paralelinérveas.</li>
+                            <li>Flores dispostas em espiguetas.</li>
+                            <li>Caule geralmente de seção circular ou achatada, folhas alternas dísticas ou raramente espiraladas, bainha geralmente aberta e fruto cariopse: Poaceae (Gramineae).</li>
+                        </ol>
+                    </div>
+                </section>
+                <section>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Glossário da chave</h4>
+                    <ul class="leaf-list space-y-3 text-on-surface-variant">
+                        <li><strong>Flores aclamídeas:</strong> flores sem perianto.</li>
+                        <li><strong>Folhas paralelinérveas:</strong> folhas com nervuras paralelas.</li>
+                        <li><strong>Espigueta:</strong> unidade de reprodução de Poaceae, formada por ráquila, glumas e antécios.</li>
+                        <li><strong>Bainha aberta:</strong> bainha foliar com margens livres.</li>
+                        <li><strong>Cariopse:</strong> fruto seco com pericarpo fusionado à semente.</li>
+                        <li><strong>Dístico:</strong> disposto em duas fileiras opostas ao longo do eixo.</li>
+                    </ul>
+                </section>
+            </div>
+
+            <div class="mt-8">
+                <h4 class="font-headline-md text-headline-md text-on-background mb-3">Importância econômica e ecológica</h4>
+                <p>As gramíneas são a principal fonte de alimento da humanidade: cerca de 70% das terras cultivadas são cobertas por gramíneas e mais de 50% das calorias consumidas pela humanidade vêm delas. O cultivo de cereais remonta a pelo menos 10 mil anos.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-5">
+                    <section class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5">
+                        <h5 class="font-headline-md text-headline-md text-on-background mb-2">Cereais</h5>
+                        <p class="text-on-surface-variant">Trigo, cevada, aveia, sorgo, milheto, arroz e milho formam a base alimentar de diferentes regiões do mundo.</p>
+                    </section>
+                    <section class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5">
+                        <h5 class="font-headline-md text-headline-md text-on-background mb-2">Usos industriais</h5>
+                        <p class="text-on-surface-variant">Cana-de-açúcar, bambus, forrageiras e cereais usados em bebidas alcoólicas sustentam cadeias produtivas importantes.</p>
+                    </section>
+                    <section class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5">
+                        <h5 class="font-headline-md text-headline-md text-on-background mb-2">Ecologia</h5>
+                        <p class="text-on-surface-variant">Pradarias, Pampas, Veldt e estepes são comunidades dominadas por gramíneas e representam cerca de 24% da vegetação terrestre.</p>
+                    </section>
+                </div>
+            </div>
+
+            <div class="mt-8">
+                <h4 class="font-headline-md text-headline-md text-on-background mb-3">Curiosidades</h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5"><strong>A flor do século nos bambus</strong><p class="text-on-surface-variant mt-2">Muitos bambus lenhosos florescem em ciclos de até 120 anos. A florada pode ocorrer de modo sincronizado e a planta morre após florescer.</p></div>
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5"><strong>Resistência ao fogo</strong><p class="text-on-surface-variant mt-2">Meristemas basais protegidos ao nível do solo permitem rebrote rápido após queimadas.</p></div>
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5"><strong>A invenção do C4</strong><p class="text-on-surface-variant mt-2">A fotossíntese C4 surgiu diversas vezes em Poaceae e favorece produtividade em climas quentes e secos.</p></div>
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5"><strong>Subfamília brasileira basal</strong><p class="text-on-surface-variant mt-2">Anomochlooideae inclui o gênero <em>Anomochloa</em>, nativo do Brasil, um dos ramos mais antigos das gramíneas.</p></div>
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5"><strong>Flores sem pétalas</strong><p class="text-on-surface-variant mt-2">As flores são pequenas e anemófilas. As lodículas ajudam a abrir a flor no momento da polinização.</p></div>
+                    <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5"><strong>Dez mil anos de civilização</strong><p class="text-on-surface-variant mt-2">O cultivo de trigo, arroz e milho está ligado à organização social complexa em sociedades agrícolas.</p></div>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-surface-container-low p-6 rounded-lg border-l-4 border-secondary">
+                <h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-3">Imagens indicadas para usos e cultivos</h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 font-caption text-caption text-on-surface-variant">
+                    <p><strong>Milho (<em>Zea mays</em>).</strong> Fonte: Por H. Zell - Obra do próprio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=11484113</p>
+                    <p><strong>Cevada (<em>Hordeum vulgare</em>).</strong> Fonte: Por raul.dupagne - Obra do próprio, Domínio público, https://commons.wikimedia.org/w/index.php?curid=2179384</p>
+                    <p><strong>Bambu (<em>Bambusa oldhamii</em>).</strong> Fonte: Por Stan Shebs, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=173294</p>
+                    <p><strong>Pastagem para alimentação do gado.</strong> Fonte: Por José Reynaldo da Fonseca - Obra do próprio, CC BY 2.5, https://commons.wikimedia.org/w/index.php?curid=876761</p>
+                </div>
+            </div>
+        </div>
+    </article>
 </div>
-<div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow flex flex-col gap-stack-md bg-background">
-<div class="flex flex-col md:flex-row gap-gutter">
-<div class="flex-1 font-body-md text-body-md text-on-surface-variant leading-relaxed">
-<h4 class="font-headline-md text-headline-md text-on-background mb-3">Texto I</h4>
-<p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
-</div>
-<div class="flex-1 rounded-xl overflow-hidden botanical-shadow h-64 md:h-auto border border-outline-variant/20">
-<img class="w-full h-full object-cover" data-alt="A vintage, sepia-toned botanical sketch of a generic dicotyledon plant showcasing detailed root structure, stem nodes, and broad leaves. The illustration is placed on aged, highly textured parchment paper with subtle, faded handwritten field notes visible in the margins, creating a highly authentic, scholarly, and antique herbarium aesthetic." src="https://lh3.googleusercontent.com/aida/AP1WRLsHLSaAvkBsH2B95LEDRCe4m-HTqs_6_OF-DbLueD6d7_1JIkw5Kn4otL9ZP_Ew6I42ywG39pFnYW7q9sgMDwomeCIpGxqBbAULzGJq3mpUbGyXaX9wD4eTaSpABinEzvUo6d4SM_SMJQNf9SoiwMr25IksNH8wAJMdNQEjGxSxSOMw3HGC8C_DxChXtO7yN5gACo5tyHKHifIbDyPKtoRMLL2EZd9Tj2SSdAYnu4pm6EvBZLMyWHyrlwE"/>
-</div>
-</div>
-<div class="mt-4">
-<h4 class="font-label-md text-label-md text-secondary uppercase tracking-wider mb-3">Tabela com caracteres diagnósticos</h4>
-<div class="overflow-x-auto rounded-lg border border-outline-variant/30">
-<table class="w-full text-left border-collapse">
-<thead>
-<tr class="bg-surface-container-low border-b border-outline-variant/30">
-<th class="p-4 font-label-md text-label-md text-on-surface">Characteristic</th>
-<th class="p-4 font-label-md text-label-md text-on-surface">Description</th>
-<th class="p-4 font-label-md text-label-md text-on-surface">Importance</th>
-</tr>
-</thead>
-<tbody class="font-body-md text-body-md text-on-surface-variant">
-<tr class="border-b border-outline-variant/20 bg-surface-container-lowest">
-<td class="p-4 font-medium text-on-background">Lorem</td>
-<td class="p-4">Ipsum dolor sit amet consectetur.</td>
-<td class="p-4">High taxonomic value</td>
-</tr>
-<tr class="border-b border-outline-variant/20 bg-surface-container-low/50">
-<td class="p-4 font-medium text-on-background">Adipiscing</td>
-<td class="p-4">Elit sed do eiusmod tempor.</td>
-<td class="p-4">Diagnostic at family level</td>
-</tr>
-<tr class="bg-surface-container-lowest">
-<td class="p-4 font-medium text-on-background">Incididunt</td>
-<td class="p-4">Ut labore et dolore magna aliqua.</td>
-<td class="p-4">Secondary characteristic</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-<div class="flex justify-center mt-4">
-<button class="bg-secondary text-on-secondary font-label-md text-label-md px-6 py-3 rounded-lg shadow-sm hover:bg-on-secondary-container transition-colors border border-outline/10 flex items-center gap-2">
-<span class="material-symbols-outlined text-[18px]">account_tree</span>
-<span>Chave para principais famílias da ordem</span>
-</button>
-</div>
-<div class="mt-8 bg-surface-container-low p-6 rounded-xl border-l-4 border-outline-variant">
-<h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-2">Referências desta seção</h4>
-<ul class="list-disc list-inside font-caption text-caption text-outline space-y-1">
-<li>Autor A. et al., 2020. Título do artigo lorem ipsum. Journal of Botany, 45(2), 112-130.</li>
-<li>Autor B., 2018. Livro sobre sistemática vegetal dolor sit amet. Editora Universitária.</li>
-</ul>
-</div>
-</div>
-</div>
-<div class="bg-surface-container-lowest w-full max-w-4xl max-h-[90vh] rounded-2xl shadow-2xl flex flex-col hidden transform scale-95 transition-transform duration-300 relative overflow-hidden" id="modalB">
-<div class="flex justify-between items-center p-6 border-b border-outline-variant/20 bg-surface">
-<h3 class="font-display text-headline-md text-primary">Morfologia</h3>
-<button class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
-<span class="material-symbols-outlined">close</span>
-</button>
-</div>
-<div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow flex flex-col gap-stack-md bg-background">
-<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-4">
-<div class="rounded-xl overflow-hidden botanical-shadow aspect-square border border-outline-variant/20">
-<img class="w-full h-full object-cover" data-alt="A close-up, highly detailed macro photograph of a botanical specimen showing complex floral structures. The focus is incredibly sharp on the stamen and pistil, set against a softly blurred, creamy beige background that emphasizes the organic, delicate textures and subtle green and yellow hues of the plant tissue." src="https://lh3.googleusercontent.com/aida/AP1WRLsu3LLkm9BWV0snrlbceMnbK2AHjY1lG49baCybetUv1PJ482g9jZbNPloXL3vWpW-u69IzEXeUPH2HAHbAPgUUMSzeMd3PuqJH_l7Orwjs32UtnBt0mv7OTsnNQSXdKhgW_UmbzdMWIdyOaJMNb-_kzXyi4F4neFPqMGgT16Fs1vO4fEK6JseLX9EjJFvuiAy0MJ1c9O2r5UsiJtPuazjBkI_zOUFtAiHM64a6WHeKbtXFOjadDkpIHg4"/>
-</div>
-<div class="rounded-xl overflow-hidden botanical-shadow aspect-square border border-outline-variant/20">
-<img class="w-full h-full object-cover" data-alt="A beautifully composed flat lay image of various leaves and small stems arranged symmetrically on a clean, light ivory paper surface. The leaves exhibit varying shades of sage, deep forest green, and hints of yellow, casting soft, natural shadows that create a calm, organized, and scientifically observant aesthetic." src="https://lh3.googleusercontent.com/aida/AP1WRLvlol9v09xpDP2dgTfVBU-9l_q2_4VxS_sEEyOdxjz2s5oF5KyA3tmCfGAQAOe0OsBGhWAi41cFOT7Dg4WfPhBwsY-EtT0v1oVroc45o-7jHGDaLsvjF64pX5nH9Hs90EU2z5UBmLU5QYxfKa-_IQrBK92biqx7kVNbXMNcL9su24D5EpdAIf0Yu92hqpwl8ZqRXv8WofBBrz9xKDyiijVmwrAhp3de-aFU6a6PHQ0lcbxjI1XyLMFSAD0"/>
-</div>
-</div>
-<div class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-<h4 class="font-headline-md text-headline-md text-on-background mb-3">Texto II</h4>
-<p class="mb-4">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p>
-<p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?</p>
-</div>
-<div class="mt-8 bg-surface-container-low p-6 rounded-xl border-l-4 border-outline-variant">
-<h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-2">Referências desta seção</h4>
-<ul class="list-disc list-inside font-caption text-caption text-outline space-y-1">
-<li>Autor C. et al., 2021. Estudo morfológico detalhado lorem ipsum. Plant Morphology, 12(4), 50-65.</li>
-</ul>
-</div>
-</div>
-</div>
-<div class="bg-surface-container-lowest w-full max-w-5xl max-h-[90vh] rounded-2xl shadow-2xl flex flex-col hidden transform scale-95 transition-transform duration-300 relative overflow-hidden" id="modalC">
-<div class="flex justify-between items-center p-6 border-b border-outline-variant/20 bg-surface">
-<h3 class="font-display text-headline-md text-primary">Curiosidades</h3>
-<button class="text-on-surface-variant hover:text-error transition-colors p-2 rounded-full hover:bg-surface-variant/50" onclick="closeModal()">
-<span class="material-symbols-outlined">close</span>
-</button>
-</div>
-<div class="p-0 overflow-y-auto custom-scrollbar flex-grow bg-background flex flex-col md:flex-row">
-<div class="w-full md:w-2/5 h-64 md:h-auto relative border-r border-outline-variant/20">
-<img class="w-full h-full object-cover" data-alt="A striking, atmospheric photograph of a historic, wood-paneled herbarium library room. The scene features tall wooden shelves filled with large, leather-bound botanical folios and glass jars containing preserved plant specimens. The room is softly lit by a single large window, casting long, dramatic shadows and creating a mood of quiet, academic discovery and timeless natural science." src="https://lh3.googleusercontent.com/aida/AP1WRLu3A-99nllyYM2WgzvdxsyuViSIdqyBKoFlgONO72_5Qf4YA0_sgZ3PT34YpB9xqQ9KST0crodmGNArVX5b2nk91yS4fUmkj1GwfamkxE7P7Dzi7oYqJiaU4oJWbFWiz_-Vs8_K2OaKYDhq2y87wXEL6E71bdOekv_JMHPu_avYNCR5yYP7e8rzMxalXAA0hPc2Sllki-ZhsJ6U3qugKbuel6gvOtbwUczDVEOIVRPEXLyJr2IHpjozPWs"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-6 md:hidden">
-<span class="text-white font-label-md text-label-md uppercase tracking-wide">Fatos Fascinantes</span>
-</div>
-</div>
-<div class="w-full md:w-3/5 p-6 md:p-10 flex flex-col justify-between">
-<div>
-<div class="inline-flex items-center gap-2 text-tertiary-container mb-4 bg-tertiary-fixed px-3 py-1 rounded-full text-caption font-bold uppercase tracking-widest hidden md:inline-flex">
-<span class="material-symbols-outlined text-[16px]">lightbulb</span> Fatos Fascinantes
-                        </div>
-<h4 class="font-headline-lg text-headline-lg text-on-background mb-6 leading-tight">Texto III</h4>
-<div class="font-body-md text-body-md text-on-surface-variant leading-relaxed space-y-4">
-<p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga.</p>
-<p>Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus.</p>
-</div>
-</div>
-<div class="mt-8 bg-surface-container p-5 rounded-lg border border-outline-variant/20">
-<h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase tracking-wider mb-2 flex items-center gap-2">
-<span class="material-symbols-outlined text-[16px]">book</span> Referências desta seção
-                        </h4>
-<ul class="list-disc list-inside font-caption text-caption text-outline space-y-1">
-<li>Autor D., 2019. Curiosidades botânicas sit amet. Nature History Magazine.</li>
-</ul>
-</div>
-</div>
-</div>
-</div>
-</div>
+
 <script>
-        const overlay = document.getElementById('modalOverlay');
-        let currentOpenModal = null;
+const overlay = document.getElementById('modalOverlay');
+let currentOpenModal = null;
 
-        function openModal(modalId) {
-            const modal = document.getElementById(modalId);
-            if (!modal) return;
-            
-            overlay.classList.remove('hidden');
-            // Small delay to allow display:block to apply before animating opacity/transform
-            setTimeout(() => {
-                overlay.classList.remove('opacity-0');
-                modal.classList.remove('hidden');
-                setTimeout(() => {
-                    modal.classList.remove('scale-95', 'opacity-0');
-                    modal.classList.add('scale-100', 'opacity-100');
-                }, 10);
-            }, 10);
-            
-            currentOpenModal = modal;
-            document.body.style.overflow = 'hidden'; // Prevent background scrolling
-        }
+function openModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (!modal) return;
 
-        function closeModal() {
-            if (!currentOpenModal) return;
-            
-            currentOpenModal.classList.remove('scale-100', 'opacity-100');
-            currentOpenModal.classList.add('scale-95', 'opacity-0');
-            overlay.classList.add('opacity-0');
-            
-            setTimeout(() => {
-                currentOpenModal.classList.add('hidden');
-                overlay.classList.add('hidden');
-                currentOpenModal = null;
-                document.body.style.overflow = '';
-            }, 300); // Match transition duration
-        }
+    overlay.classList.remove('hidden');
+    modal.classList.remove('hidden');
 
-        // Close on overlay click
-        overlay.addEventListener('click', (e) => {
-            if (e.target === overlay) {
-                closeModal();
-            }
-        });
+    requestAnimationFrame(() => {
+        overlay.classList.remove('opacity-0');
+        modal.classList.remove('scale-95', 'opacity-0');
+        modal.classList.add('scale-100', 'opacity-100');
+    });
 
-        // Close on Escape key
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && currentOpenModal) {
-                closeModal();
-            }
-        });
-    </script>
-</body></html>
+    currentOpenModal = modal;
+    document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+    if (!currentOpenModal) return;
+
+    currentOpenModal.classList.remove('scale-100', 'opacity-100');
+    currentOpenModal.classList.add('scale-95', 'opacity-0');
+    overlay.classList.add('opacity-0');
+
+    setTimeout(() => {
+        currentOpenModal.classList.add('hidden');
+        overlay.classList.add('hidden');
+        currentOpenModal = null;
+        document.body.style.overflow = '';
+    }, 300);
+}
+
+overlay.addEventListener('click', (event) => {
+    if (event.target === overlay) closeModal();
+});
+
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && currentOpenModal) closeModal();
+});
+</script>
+</body>
+</html>
