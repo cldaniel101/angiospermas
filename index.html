@@ -218,6 +218,47 @@ tailwind.config = {
         </figure>
     </section>
 
+    <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg border-y border-outline-variant/30 scroll-mt-24" id="feijao-arroz">
+        <div class="grid grid-cols-1 lg:grid-cols-[0.85fr_1fr] gap-gutter items-start">
+            <figure class="w-full overflow-hidden rounded-lg botanical-shadow border border-outline-variant/30 bg-surface-container-low">
+                <img alt="Prato brasileiro com feijão e arroz" class="w-full h-[300px] md:h-[420px] object-cover" src="png/Introdução — Feijão e Arroz.jpeg"/>
+                <figcaption class="px-5 py-4 font-caption text-caption text-on-surface-variant">
+                    Feijão e arroz como ponto de partida para relacionar Fabaceae e Poaceae à alimentação brasileira.
+                </figcaption>
+            </figure>
+            <div class="space-y-5">
+                <div>
+                    <span class="font-label-md text-label-md text-secondary uppercase">Introdução</span>
+                    <h2 class="font-display text-headline-lg text-on-background mt-2">Feijão e Arroz: o Prato do Povo Brasileiro</h2>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                    Historicamente, a combinação do feijão com arroz surgiu durante o processo de colonização do Brasil. O feijão já era consumido pelos povos originários junto com a mandioca e seus derivados; foi durante a colonização portuguesa que o arroz foi introduzido no país e, ao longo do tempo, incorporado à culinária brasileira, tornando-se um dos principais acompanhamentos na alimentação nacional (Macêdo, 2021).
+                </p>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                    Atualmente, essa combinação está presente em todo o território brasileiro. No estado do Rio de Janeiro, a feijoada é preparada com o feijão-preto, <em>Phaseolus vulgaris</em>, e servida com arroz branco, <em>Oryza sativa</em>, constituindo um dos pratos mais importantes da culinária nacional (Cascudo, 2004).
+                </p>
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-on-background mb-2">O Feijão</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        O feijão comum, <em>Phaseolus vulgaris</em>, possui diversas variedades amplamente consumidas no Brasil. Além dele, o feijão-fradinho e o feijão-caupi, ambos <em>Vigna unguiculata</em>, possuem grande importância alimentar (Santos et al., 2015). O feijão pertence à família Fabaceae (Leguminosae), ordem Fabales.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-on-background mb-2">O Arroz</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Dentre as espécies domésticas de arroz, destacam-se o arroz-asiático, <em>Oryza sativa</em>, responsável pela maior parte da produção mundial, e o arroz-africano, <em>Oryza glaberrima</em>, cultivado principalmente em regiões da África Ocidental (Pereira, 2019). O arroz pertence à família Poaceae (Gramineae), subfamília Ehrhartoideae.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-on-background mb-2">Complementação Nutricional</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Juntos, o feijão e o arroz formam uma refeição completa: fornecem carboidratos, fibras e proteínas com perfis complementares de aminoácidos. O arroz apresenta maior concentração de aminoácidos sulfurados (metionina e cisteína), mas menor teor de lisina; o feijão apresenta maior teor de lisina e menor quantidade dos aminoácidos sulfurados. O consumo conjunto aumenta a qualidade biológica das proteínas consumidas (Domene et al., 2021; Brasil, 2020).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg scroll-mt-24" id="fabaceae">
         <div class="mb-stack-md flex flex-col items-center text-center max-w-3xl mx-auto">
             <span class="font-label-md text-label-md text-secondary uppercase">Ordem Fabales</span>
@@ -290,7 +331,7 @@ tailwind.config = {
                 </div>
                 <div class="p-6 flex flex-col flex-grow">
                     <h3 class="font-headline-md text-headline-md text-on-background mb-3">Informações gerais</h3>
-                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Introdução sobre feijão e arroz, distribuição cosmopolita, nomenclatura e filogenia das gramíneas.</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Distribuição cosmopolita, nomenclatura, filogenia das gramíneas e subfamílias em clados como PACCAD e BEP.</p>
                     <button class="w-full bg-surface-container text-primary font-label-md text-label-md py-3 rounded-lg border border-primary/20 hover:bg-surface-variant transition-colors flex justify-center items-center gap-2" onclick="openModal('modalPoaceaeInfo')">
                         <span>Abrir ficha</span>
                         <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
@@ -430,7 +471,10 @@ tailwind.config = {
             <div class="mt-8 bg-surface-container-low p-6 rounded-lg border-l-4 border-secondary">
                 <h4 class="font-label-md text-label-md text-on-surface-variant font-bold uppercase mb-3">Imagens indicadas para esta ficha</h4>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <p class="font-caption text-caption text-on-surface-variant"><strong>Inflorescências de Mimosoideae.</strong> Grupo tradicional de Fabaceae caracterizado por flores pequenas reunidas em capítulos globosos e por numerosos estames longos e vistosos. Fonte: Dreamstime, imagem "Flor de Mimosoideae", ID 98412148. Autor: Tin Nguyen Chon.</p>
+                    <figure class="rounded-lg overflow-hidden border border-outline-variant/30 bg-surface-container-lowest">
+                        <img alt="Inflorescências de Mimosoideae com flores pequenas reunidas em capítulos globosos" class="w-full h-48 object-cover" src="png/Inflorescências de Mimosoideae.jpeg"/>
+                        <figcaption class="p-4 font-caption text-caption text-on-surface-variant"><strong>Inflorescências de Mimosoideae.</strong> Grupo tradicional de Fabaceae caracterizado por flores pequenas reunidas em capítulos globosos e por numerosos estames longos e vistosos, que dão à flor aparência de "pompom". Fonte: Dreamstime, imagem "Flor de Mimosoideae", ID 98412148. Autor: Tin Nguyen Chon.</figcaption>
+                    </figure>
                     <figure class="rounded-lg overflow-hidden border border-outline-variant/30 bg-surface-container-lowest">
                         <img alt="Flor de Senna pendula" class="w-full h-48 object-cover" src="png/Flor de Senna pendula.jpeg"/>
                         <figcaption class="p-4 font-caption text-caption text-on-surface-variant"><strong><em>Senna pendula</em>.</strong> Representante de Caesalpinioideae, com pétalas amarelas vistosas, simetria irregular e ausência de quilha típica de Faboideae. Fonte: Legume Data Portal. Foto: Luciano P. de Queiroz.</figcaption>
@@ -602,10 +646,11 @@ tailwind.config = {
         <div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow bg-background modal-copy">
             <div class="grid grid-cols-1 lg:grid-cols-[1fr_0.8fr] gap-gutter">
                 <div>
-                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Feijão e arroz: o prato do povo brasileiro</h4>
-                    <p>A combinação de feijão com arroz se consolidou historicamente no Brasil. O feijão já era consumido pelos povos originários com mandioca e derivados; o arroz foi introduzido durante a colonização portuguesa e se tornou um dos principais acompanhamentos da alimentação nacional.</p>
-                    <p>O feijão comum, <em>Phaseolus vulgaris</em>, pertence à família Fabaceae. O arroz, com destaque para <em>Oryza sativa</em> e <em>Oryza glaberrima</em>, pertence à família Poaceae, subfamília Ehrhartoideae.</p>
-                    <p>Juntos, feijão e arroz fornecem carboidratos, fibras e proteínas com perfis complementares de aminoácidos: o arroz tem mais aminoácidos sulfurados e menos lisina; o feijão tem mais lisina e menos aminoácidos sulfurados.</p>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Família Poaceae / Gramineae</h4>
+                    <p>Poaceae é a família das gramíneas, um dos grupos de plantas mais importantes do planeta do ponto de vista ecológico e econômico. São majoritariamente ervas com crescimento rizomatoso, mas incluem formas arbóreas como os bambus, que podem alcançar cerca de 40 metros.</p>
+                    <p>A família tem cerca de 650 gêneros e aproximadamente 9.700 espécies, com distribuição cosmopolita. Ocorre em desertos, ambientes marinhos, grandes altitudes, florestas tropicais, campos abertos e regiões árticas.</p>
+                    <h5 class="font-headline-md text-headline-md text-on-background mt-6 mb-2">Nomenclatura</h5>
+                    <p>O nome Poaceae foi proposto por Barnhart (1895), derivado do gênero tipo <em>Poa</em>. Gramineae, proposto por A. L. de Jussieu em 1789, é mais antigo e também aceito pela nomenclatura botânica.</p>
                 </div>
                 <figure class="rounded-lg overflow-hidden botanical-shadow bg-surface-container-low border border-outline-variant/30">
                     <img alt="Gramínea representativa da família Poaceae" class="w-full h-72 lg:h-full object-cover" src="png/BOULENGER Xavier.jpeg"/>
@@ -615,14 +660,14 @@ tailwind.config = {
 
             <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-gutter">
                 <section>
-                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Família Poaceae / Gramineae</h4>
-                    <p>Poaceae é a família das gramíneas, um dos grupos de plantas mais importantes do planeta do ponto de vista ecológico e econômico. São majoritariamente ervas com crescimento rizomatoso, mas incluem formas arbóreas como os bambus, que podem alcançar cerca de 40 metros.</p>
-                    <p>A família tem cerca de 650 gêneros e aproximadamente 9.700 espécies, com distribuição cosmopolita. Ocorre em desertos, ambientes marinhos, grandes altitudes, florestas tropicais, campos abertos e regiões árticas.</p>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Filogenia</h4>
+                    <p>A monofilia da família é sustentada por perianto reduzido, fruto cariopse, escutelo lateral e evidências moleculares.</p>
+                    <p>O GPWG (2001) reconheceu 12 subfamílias organizadas em clados como PACCAD e BEP, além de linhagens basais.</p>
                 </section>
                 <section>
-                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Nomenclatura e filogenia</h4>
-                    <p>O nome Poaceae foi proposto por Barnhart (1895), derivado do gênero tipo <em>Poa</em>. Gramineae, proposto por A. L. de Jussieu em 1789, é mais antigo e também aceito pela nomenclatura botânica.</p>
-                    <p>A monofilia da família é sustentada por perianto reduzido, fruto cariopse, escutelo lateral e evidências moleculares. O GPWG (2001) reconheceu 12 subfamílias organizadas em clados como PACCAD e BEP, além de linhagens basais.</p>
+                    <h4 class="font-headline-md text-headline-md text-on-background mb-3">Classificação geral</h4>
+                    <p>As subfamílias de Poaceae são agrupadas em linhagens basais e nos clados BEP e PACCAD, usados para comparar padrões de hábito, distribuição e morfologia floral.</p>
+                    <p>Essa organização ajuda a reconhecer grupos temperados, tropicais, bambus e espécies forrageiras sem tratar as gramíneas como um bloco uniforme.</p>
                 </section>
             </div>
 
