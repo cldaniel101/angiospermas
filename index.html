@@ -590,15 +590,52 @@ tailwind.config = {
         <div class="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-grow bg-background modal-copy">
             <h4 class="font-headline-md text-headline-md text-on-background mb-3">Chave dicotômica para identificação</h4>
             <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5">
-                <ol class="space-y-2 text-on-surface-variant list-decimal list-inside">
-                    <li>Flores diclamídeas e não dispostas em capítulos.</li>
-                    <li>Flores heteroclamídeas, com ovário súpero.</li>
-                    <li>Plantas terrestres, folhas alternas e folíolos peninérveos.</li>
-                    <li>Anteras rimosas e flor com um único pistilo.</li>
-                    <li>Plantas com estípulas não transformadas em ócrea.</li>
-                    <li>Folhas compostas: Fabaceae (Leguminosae).</li>
-                </ol>
-                <p class="mt-4 text-on-surface-variant">Caminho alternativo destacado no material: flores com dois ou mais pistilos, folhas alternas não espiralizadas, folhas sem pontuações translúcidas e pétala única em flores zigomorfas também conduzem a Fabaceae.</p>
+                <p class="font-caption text-caption text-on-surface-variant mb-3"><strong>Fonte:</strong> Souza, V.C. &amp; Lorenzi, H. <em>Botânica Sistemática: Guia Ilustrado para Identificação das Famílias de Angiospermas da Flora Brasileira</em>, baseado em APG II. Instituto Plantarum, Nova Odessa.</p>
+                <p class="text-on-surface-variant mb-5">Siga os números ao final de cada linha. Quando aparecer o nome de uma família, a identificação está concluída.</p>
+                <h5 class="font-headline-md text-headline-md text-secondary mb-3">— Flores diclamídeas —</h5>
+                <div class="overflow-x-auto rounded-lg border border-outline-variant/30">
+                    <table class="w-full text-left border-collapse min-w-[760px]">
+                        <thead>
+                            <tr class="bg-surface-container-lowest border-b border-outline-variant/30">
+                                <th class="p-3 font-label-md text-label-md text-on-surface">Nº</th>
+                                <th class="p-3 font-label-md text-label-md text-on-surface">Característica</th>
+                                <th class="p-3 font-label-md text-label-md text-on-surface">Próximo passo / resultado</th>
+                            </tr>
+                        </thead>
+                        <tbody class="font-body-md text-body-md text-on-surface-variant">
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-low"><td class="p-3 font-medium text-on-background">1</td><td class="p-3">Flores não dispostas em capítulos</td><td class="p-3 font-medium text-on-background">4</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-3 font-medium text-on-background">4</td><td class="p-3">Flores heteroclamídeas</td><td class="p-3 font-medium text-on-background">66</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-low"><td class="p-3 font-medium text-on-background">66</td><td class="p-3">Ovário súpero</td><td class="p-3 font-medium text-on-background">89</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-3 font-medium text-on-background">89</td><td class="p-3">Plantas terrestres</td><td class="p-3 font-medium text-on-background">93</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-low"><td class="p-3 font-medium text-on-background">93</td><td class="p-3">Folhas alternas</td><td class="p-3 font-medium text-on-background">94</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-3 font-medium text-on-background">94</td><td class="p-3">Folhas ou folíolos peninérveos</td><td class="p-3 font-medium text-on-background">107</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-low"><td class="p-3 font-medium text-on-background">107</td><td class="p-3">Anteras rimosas</td><td class="p-3 font-medium text-on-background">108</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-3 font-medium text-on-background">108</td><td class="p-3">Flor com um único pistilo</td><td class="p-3 font-medium text-on-background">116</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-low"><td class="p-3 font-medium text-on-background">116</td><td class="p-3">Plantas com estípulas não transformadas em ócrea</td><td class="p-3 font-medium text-on-background">117</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-3 font-medium text-on-background">117</td><td class="p-3">Estípulas com estípulas</td><td class="p-3 font-medium text-on-background">119</td></tr>
+                            <tr class="bg-surface-container-low"><td class="p-3 font-medium text-on-background">119</td><td class="p-3">Folhas compostas</td><td class="p-3 font-bold text-primary">Fabaceae (Leguminosae)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h5 class="font-headline-md text-headline-md text-secondary mt-6 mb-3">Ou</h5>
+                <div class="overflow-x-auto rounded-lg border border-outline-variant/30">
+                    <table class="w-full text-left border-collapse min-w-[760px]">
+                        <thead>
+                            <tr class="bg-surface-container-lowest border-b border-outline-variant/30">
+                                <th class="p-3 font-label-md text-label-md text-on-surface">Nº</th>
+                                <th class="p-3 font-label-md text-label-md text-on-surface">Característica</th>
+                                <th class="p-3 font-label-md text-label-md text-on-surface">Próximo passo / resultado</th>
+                            </tr>
+                        </thead>
+                        <tbody class="font-body-md text-body-md text-on-surface-variant">
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-low"><td class="p-3 font-medium text-on-background">108</td><td class="p-3">Flores com dois ou mais pistilos</td><td class="p-3 font-medium text-on-background">109</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-3 font-medium text-on-background">109</td><td class="p-3">Folhas não palmilobadas</td><td class="p-3 font-medium text-on-background">110</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-low"><td class="p-3 font-medium text-on-background">110</td><td class="p-3">Folhas alternas não espiralizadas</td><td class="p-3 font-medium text-on-background">112</td></tr>
+                            <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-3 font-medium text-on-background">112</td><td class="p-3">Folhas sem pontuação translúcidas</td><td class="p-3 font-medium text-on-background">113</td></tr>
+                            <tr class="bg-surface-container-low"><td class="p-3 font-medium text-on-background">113</td><td class="p-3">Pétala única, flores zigomorfas</td><td class="p-3 font-bold text-primary">Fabaceae (Leguminosae)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
 
             <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-gutter">
@@ -608,8 +645,8 @@ tailwind.config = {
                         <li><strong>Flores diclamídeas:</strong> flores com cálice e corola diferenciados.</li>
                         <li><strong>Flores heteroclamídeas:</strong> cálice e corola morfologicamente distintos entre si.</li>
                         <li><strong>Anteras rimosas:</strong> anteras que se abrem por fendas longitudinais.</li>
-                        <li><strong>Ócrea:</strong> bainha membranosa que envolve o caule acima do nó.</li>
-                        <li><strong>Flores zigomorfas:</strong> flores com simetria bilateral.</li>
+                        <li><strong>Ócrea:</strong> bainha membranosa que envolve o caule acima do nó, característica de Polygonaceae.</li>
+                        <li><strong>Flores zigomorfas:</strong> flores com simetria bilateral, com um único plano de simetria.</li>
                     </ul>
                 </section>
                 <section>
@@ -807,14 +844,28 @@ tailwind.config = {
                 <section>
                     <h4 class="font-headline-md text-headline-md text-on-background mb-3">Chave dicotômica para identificação</h4>
                     <div class="bg-surface-container-low border border-outline-variant/30 rounded-lg p-5">
-                        <ol class="space-y-2 text-on-surface-variant list-decimal list-inside">
-                            <li>Flores aclamídeas.</li>
-                            <li>Folhas alternas.</li>
-                            <li>Inflorescência de outros tipos.</li>
-                            <li>Folhas paralelinérveas.</li>
-                            <li>Flores dispostas em espiguetas.</li>
-                            <li>Caule geralmente de seção circular ou achatada, folhas alternas dísticas ou raramente espiraladas, bainha geralmente aberta e fruto cariopse: Poaceae (Gramineae).</li>
-                        </ol>
+                        <p class="font-caption text-caption text-on-surface-variant mb-3"><strong>Fonte:</strong> Souza, V.C. &amp; Lorenzi, H. <em>Botânica Sistemática: Guia Ilustrado para Identificação das Famílias de Angiospermas da Flora Brasileira</em>, baseado em APG II. Instituto Plantarum, Nova Odessa.</p>
+                        <p class="text-on-surface-variant mb-5">Siga os números ao final de cada linha. Quando aparecer o nome de uma família, a identificação está concluída.</p>
+                        <h5 class="font-headline-md text-headline-md text-secondary mb-3">— Flores aclamídeas —</h5>
+                        <div class="overflow-x-auto rounded-lg border border-outline-variant/30">
+                            <table class="w-full text-left border-collapse min-w-[620px]">
+                                <thead>
+                                    <tr class="bg-surface-container-lowest border-b border-outline-variant/30">
+                                        <th class="p-3 font-label-md text-label-md text-on-surface">Nº</th>
+                                        <th class="p-3 font-label-md text-label-md text-on-surface">Característica</th>
+                                        <th class="p-3 font-label-md text-label-md text-on-surface">Próximo passo / resultado</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="font-body-md text-body-md text-on-surface-variant">
+                                    <tr class="border-b border-outline-variant/20 bg-surface-container-low"><td class="p-3 font-medium text-on-background">1</td><td class="p-3">Flores aclamídeas</td><td class="p-3 font-medium text-on-background">2</td></tr>
+                                    <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-3 font-medium text-on-background">2</td><td class="p-3">Folhas alternas</td><td class="p-3 font-medium text-on-background">5</td></tr>
+                                    <tr class="border-b border-outline-variant/20 bg-surface-container-low"><td class="p-3 font-medium text-on-background">5</td><td class="p-3">Inflorescência de outros tipos</td><td class="p-3 font-medium text-on-background">6</td></tr>
+                                    <tr class="border-b border-outline-variant/20 bg-surface-container-lowest"><td class="p-3 font-medium text-on-background">6</td><td class="p-3">Folhas paralelinérveas</td><td class="p-3 font-medium text-on-background">7</td></tr>
+                                    <tr class="border-b border-outline-variant/20 bg-surface-container-low"><td class="p-3 font-medium text-on-background">7</td><td class="p-3">Flores dispostas em espiguetas</td><td class="p-3 font-medium text-on-background">8</td></tr>
+                                    <tr class="bg-surface-container-lowest"><td class="p-3 font-medium text-on-background">8</td><td class="p-3">Caule geralmente de seção circular ou achatada; folhas alternas dísticas ou muito raramente espiraladas, com bainha geralmente aberta; fruto cariopse</td><td class="p-3 font-bold text-primary">Poaceae (Gramineae)</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
                     </div>
                 </section>
                 <section>
